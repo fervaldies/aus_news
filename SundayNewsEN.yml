@@ -1,127 +1,96 @@
-date: 2026-11-22
+date: 2026-11-29
 day: Sunday
 news:
-- title: COP31 climate talks go into overtime as countries remain divided on key issues
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/news/international/world-news/cop31-talks-stretch-into-overtime-as-countries-remain-divided-on-key-climate-issues/articleshow/136060200.cms
-  good: false
-  trending: false
-  why: Global climate agreements directly impact future energy costs and environmental policies.
-  cat: CLIMATE
-  visual:
-    type: icon
-- title: Thermal drones spot snakes hiding in Australian tree canopies for the very first time
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/science/nature/scientists-used-thermal-drones-to-detect-snakes-hiding-high-in-australian-forest-canopies-for-the-first-time-the-technology-recorded-20-sightings-of-carpet-pythons-and-green-tree-snakes-across-three-forest-systems/articleshow/135981310.cms
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/CSIRO_ScienceImage_3814_Taking_Organic_Vapour_Samples.jpg/1280px-CSIRO_ScienceImage_3814_Taking_Organic_Vapour_Samples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: David McClenaghan, CSIRO · CC BY 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3814_Taking_Organic_Vapour_Samples.jpg
-    query: eucalypt tree canopy
-- title: Hardware giant Bunnings cuts its tech workforce by 40 percent and moves roles offshore
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/business/hardware-giant-bunnings-slashes-tech-workforce-by-40-per-cent-to-offshore-roles-c-23173203
-  good: false
-  trending: false
-  why: Massive local tech layoffs signal broader employment shifts in the retail sector.
-  cat: BUSINESS
-  visual:
-    type: chart
-    chart: scale
-    unit: ''
-    prefix: ''
-    decimals: 1
-    source: Bunnings
-    hedge: false
-    title_en: Technology team roles
-    items:
-    - label_en: Permanently lost roles
-      value: 230
-    - label_en: Contractors retired
-      value: 120
-    - label_en: Remaining technology team members
-      value: 500
-    highlight: 350
-    fallback:
-      type: map
-      country: Australia
-      place: Australia
-      lat: -25.2744
-      lon: 133.7751
-      span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robertson%27s_Hardware_%26_Warehouse_store_front.jpg/1280px-Robertson%27s_Hardware_%26_Warehouse_store_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Mkhondza · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Robertson%27s_Hardware_%26_Warehouse_store_front.jpg
-    query: hardware store warehouse
-  chart_check:
-    result: ok
-    template: scale
-- title: Wild storms leave 24,000 South Australian homes without power and cause flight delays
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/flights-delayed-24000-south-australian-homes-without-power-across-eyre-peninsula-as-wild-storms-hit-c-23187547
-  good: false
-  trending: false
-  why: ''
-  cat: WEATHER
-  visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 1
-    source: SA Power Networks
-    hedge: false
-    title_en: South Australian homes without power
-    labels_en:
-    - Adelaide homes
-    - Eyre Peninsula properties
-    - Total homes without power
-    values:
-    - 3000
-    - 10000
-    - 28000
-    fallback:
-      type: map
-      country: Australia
-      place: South Australia
-      lat: -30.0
-      lon: 135.0
-      span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/1280px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Maxime Raynal from France · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg
-    query: storm clouds lightning
-  chart_check:
-    result: ok
-    template: bars
-- title: Missing teenager found alive after surviving six days in the Australian woodlands
-  source: The Atlanta Journal-Constitution
-  url: https://www.ajc.com/news/2026/11/a-missing-teen-found-alive-after-6-days-in-australian-woodlands/
+- title: How do 2,800 people just vanish? The endless search for Australia's missing.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/nov/29/how-can-they-just-vanish-search-for-australias-missing-persons
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: number
-    number: '6'
-    label: days missing
+    type: icon
+- title: Erin Patterson files High Court appeal over mushroom murder convictions.
+  source: U.S. News & World Report
+  url: https://www.usnews.com/news/world/articles/2026-11-27/australian-mushroom-murderer-erin-patterson-files-high-court-appeal-bid
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: High Court of Australia
+    lat: -35.2993
+    lon: 149.1278
+    span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%28Banksia_coccinea_habitat_and_Toolbrunup_Peak_in_Gnowangerup_Shire%2C_Australia%29_-_DPLA_-_e3fe3f922925b9ee22b92d55dd0c6763.jpg/1280px-%28Banksia_coccinea_habitat_and_Toolbrunup_Peak_in_Gnowangerup_Shire%2C_Australia%29_-_DPLA_-_e3fe3f922925b9ee22b92d55dd0c6763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Carlquist, Sherwin John, 1930-2021 · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:(Banksia_coccinea_habitat_and_Toolbrunup_Peak_in_Gnowangerup_Shire,_Australia)_-_DPLA_-_e3fe3f922925b9ee22b92d55dd0c6763.jpg
-    query: dense Australian bushland
-hashtags: []
-question: ''
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Barrington_Court_Stables%2C_South_facade.jpg/1280px-Barrington_Court_Stables%2C_South_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Martinvl · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Barrington_Court_Stables,_South_facade.jpg
+    query: court building facade
+- title: Data centres spark a massive $59.5 billion surge in Australian business spending.
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/business/australian-tech-spending-could-overtake-mining-as-businesses-pour-594bn-into-artificial-intelligence-c-23216976
+  good: false
+  trending: false
+  why: New digital infrastructure investments directly affect electricity prices and local jobs.
+  cat: ECONOMY
+  visual:
+    type: chart
+    chart: bignum
+    unit: '%'
+    prefix: $
+    decimals: 1
+    source: Australian Bureau of Statistics
+    hedge: false
+    title_en: Australian business capital expenditure
+    so_what_en: Largest increase since 2011
+    value: 59.5
+    label_en: business capital expenditure
+    change_unit: '%'
+    change: 12.2
+    fallback:
+      type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rack_of_Worldwide_LHC_Computing_Grid.jpg/1280px-Rack_of_Worldwide_LHC_Computing_Grid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Marián Hubinský · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Rack_of_Worldwide_LHC_Computing_Grid.jpg
+    query: server racks data centre
+  chart_check:
+    result: ok
+    template: bignum
+- title: Flight Centre warns customers that passport data was exposed in a breach.
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/business/flight-centre-data-breach-travel-firm-warns-significant-number-of-records-may-have-been-accessed-c-23215340
+  good: false
+  trending: false
+  why: Exposed passport data leaves affected citizens vulnerable to identity theft.
+  cat: TECH
+  visual:
+    type: icon
+- title: Ken Wyatt becomes Western Australia's first Indigenous governor.
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-11-16/ken-wyatt-named-as-wa-s-first-indigenous-governor/107391360
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: map
+    country: Australia
+    place: Western Australia
+    lat: -25.3044
+    lon: 121.661
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg/1280px-Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: JJ Harrison ( https://www.jjharrison.com.au/ ) · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Australian_House_of_Representatives_-_Parliament_of_Australia.jpg
+    query: parliament building australia
+hashtags:
+- '#ErinPatterson'
+- '#FlightCentre'
+- '#KenWyatt'
+- '#HighCourt'
+question: How can the authorities improve the ongoing search for missing people?
