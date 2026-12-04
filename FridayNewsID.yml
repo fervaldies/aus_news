@@ -1,32 +1,13 @@
-date: 2026-11-27
+date: 2026-12-04
 day: Friday
 news:
-- title: Australia bagian selatan dan tengah hadapi musim panas ekstrem dengan risiko kebakaran hutan tinggi
-  source: The Guardian
-  url: https://www.theguardian.com/environment/2026/nov/27/southern-and-central-australia-face-summer-of-heightened-bushfire-risk-and-heatwaves
+- title: Alergi Makanan pada Anak di Australia Turun Setelah Pedoman Pemberian Makan Bayi Diperbarui
+  source: News-Medical.net
+  url: https://www.news-medical.net/news/20261203/Australian-childhood-food-allergies-fall-following-updated-infant-feeding-guidelines.aspx
   good: false
   trending: false
-  why: Gelombang panas ekstrem dan kebakaran hutan secara langsung mengancam rumah, keselamatan, dan kesehatan.
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Australia
-    place: Australia Tengah
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bushfire_smoke_under_clouds_Tamala_park_western_Australia.jpg/1280px-Bushfire_smoke_under_clouds_Tamala_park_western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Leon Brooks · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Bushfire_smoke_under_clouds_Tamala_park_western_Australia.jpg
-    query: australian bushfire landscape
-- title: Ulasan pedas terbaru kritik tajam badan pengawas sanksi Australia yang tak bertaji
-  source: The Canberra Times
-  url: https://www.canberratimes.com.au/story/9399213/scathing-report-slams-toothless-sanctions-watchdog/
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
+  why: Panduan pemberian makan bayi yang diperbarui berhasil mengurangi alergi makanan pada masa kanak-kanak.
+  cat: HEALTH
   visual:
     type: map
     country: Australia
@@ -35,15 +16,51 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament house building
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Koin perak curian dari bangkai kapal tahun 1712 akhirnya kembali ke Australia setelah tiga abad di luar negeri
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/rest-of-world/in-1712-a-dutch-east-india-company-ship-sank-off-western-australia-with-thousands-of-silver-coins-314-years-later-23-coins-stolen-from-its-wreck-have-returned-from-california-and-amsterdam-after-an-international-investigation/articleshow/136177968.cms
+    url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Baby_eating_foods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Priyamurugesan2306 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Baby_eating_foods.jpg
+    query: baby eating food
+- title: Pemerintahan Albanese Menunda Larangan Senjata Nuklir Global Meskipun Ada Janji 2018
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: map
+    country: Australia
+    place: Canberra
+    lat: -35.2809
+    lon: 149.13
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canberra_%28AU%29%2C_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg/1280px-Canberra_%28AU%29%2C_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Canberra_(AU),_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg
+    query: Parliament House Canberra
+- title: Keluarga Pekerja Kemanusiaan Australia Zomi Frankcom yang Tewas Akan Tempuh Jalur Hukum Terhadap Israel
+  source: 7NEWS Australia
+  url: https://7news.com.au/news/conflict/grieving-family-to-legally-challenge-israel-after-australian-aid-worker-zomi-frankcom-killed-in-2024-gaza-bombing-c-23231609
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: 颐园居 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg
+    query: court building exterior
+- title: Penyelidikan Kekerasan Seksual Pasukan Pertahanan Australia Dimulai Tanpa Ada yang Ditutup-tutupi
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-11-28/australian-military-sexual-violence-inquiry-to-begin/107422632
   good: false
   trending: false
   why: ''
@@ -56,42 +73,26 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Various_antique_and_rare_coins_in_a_coin_album.jpg/1280px-Various_antique_and_rare_coins_in_a_coin_album.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Billjones94 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Various_antique_and_rare_coins_in_a_coin_album.jpg
-    query: antique silver coins
-  chart_check:
-    result: 'not used: 0 isn''t in the article; a quoted sentence isn''t in the article'
-- title: Senator Liberal Australia Selatan Leah Blyth pindah ke partai One Nation
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-26/federal-politics-live-blog-november-26/107427220
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: Australia
-    place: Australia Selatan
-    lat: -34.9285
-    lon: 138.6007
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament building
-- title: Remaja bangun situs web untuk lestarikan kenangan keluarga dan pesan pascakematian bagi orang terkasih
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg/1280px-The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Treydallas3 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg
+    query: military barracks building
+- title: Penyelamatan Anak Sapi oleh Wanita Australia Berkembang Menjadi Suaka Margasatwa yang Telah Tempatkan Kembali 500 Sapi
   source: Times of India
-  url: https://timesofindia.indiatimes.com/world/rest-of-world/17-year-old-on-australias-gold-coast-feared-her-nans-stories-would-be-lost-so-she-built-a-website-where-people-record-messages-for-loved-ones-to-receive-on-birthdays-and-christmases-after-they-die/articleshow/136161647.cms
+  url: https://timesofindia.indiatimes.com/world/rest-of-world/an-australian-woman-rescued-two-newborn-dairy-calves-from-slaughter-in-2020-six-years-later-one-of-them-stands-192-cm-tall-and-the-rescue-organisation-he-inspired-has-rehomed-more-than-500-cattle/articleshow/136363220.cms
   good: true
   trending: false
   why: ''
   cat: GOOD NEWS
   visual:
-    type: icon
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/3/38/Macbook_apple_imac_computer_screen_laptop_notebook_technology-758989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: PXHERE · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Macbook_apple_imac_computer_screen_laptop_notebook_technology-758989.jpg
-    query: laptop computer screen
+    url: https://upload.wikimedia.org/wikipedia/commons/6/60/Francis_Daniel_Devlan_-_Cows_in_Pasture_-_1918.539.1_-_Reading_Public_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Francis Devlan · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Francis_Daniel_Devlan_-_Cows_in_Pasture_-_1918.539.1_-_Reading_Public_Museum.jpg
+    query: cows in pasture
