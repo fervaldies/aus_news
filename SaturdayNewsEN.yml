@@ -1,32 +1,32 @@
-date: 2026-11-28
+date: 2026-12-05
 day: Saturday
 news:
-- title: Victorian polls open soon as voters prepare to decide the next state government.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038
+- title: A family sold their massive 129,000-hectare Western Australia sheep station for over $4 million to a charity protecting wildlife.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/a-family-that-spent-nearly-40-years-caring-for-a-former-sheep-station-in-western-australia-has-sold-the-129000-hectare-property-for-more-than-a4-million-to-a-charity-that-plans-to-protect-its-wildlife/articleshow/136421077.cms
   good: false
-  trending: false
-  why: The state election determines local laws, healthcare, and education funding.
-  cat: POLITICS
+  trending: true
+  why: ''
+  cat: BUSINESS
   visual:
     type: map
     country: Australia
-    place: Victoria
-    lat: -37.4713
-    lon: 144.7852
-    span: 12
+    place: Western Australia
+    lat: -25.3297
+    lon: 122.3789
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Parliament_House_Melbourne_2010.jpg/1280px-Parliament_House_Melbourne_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Elekhh · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parliament_House_Melbourne_2010.jpg
-    query: Victorian Parliament House Melbourne
-- title: Wild storms cap off Australia's wettest El Niño spring on record.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544
+    url: https://live.staticflickr.com/8739/28315588160_b9a33ae260_b.jpg
+    credit: Queensland State Archives · Public domain · Flickr
+    page: https://www.flickr.com/photos/60455048@N02/28315588160
+    query: arid sheep station
+- title: A court rejected a defense and ordered a child to be returned to Australia.
+  source: The New Zealand Herald
+  url: https://www.nzherald.co.nz/nz/family-court-rejects-grave-risk-defence-orders-child-be-returned-to-australia/AYMCSGPOQ5AOLGNAUZS7FPKBT4/
   good: false
-  trending: false
-  why: ''
-  cat: CLIMATE
+  trending: true
+  why: Child custody disputes across borders affect family legal rights and obligations.
+  cat: JUSTICE
   visual:
     type: map
     country: Australia
@@ -35,62 +35,95 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg/1280px-Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jim Vajda · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg
-    query: severe storm lightning
-- title: More Australian cattle are being raised in feedlots in a major industry shift.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-28/australian-cattle-feedlot-industry-record-growth/107420348
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
+    query: courthouse building exterior
+- title: Secret documents reveal England investigated Australia for ball-tampering during the Ashes.
+  source: NewsX
+  url: https://www.newsx.com/sports/we-finally-got-some-proof-englands-secret-ball-tampering-investigation-against-australia-during-ashes-revealed-297079/
   good: false
-  trending: false
+  trending: true
   why: ''
-  cat: BUSINESS
+  cat: SPORT
   visual:
-    type: icon
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: The Guardian
+    hedge: false
+    title_en: Ashes cricket series match results
+    labels_en:
+    - Australia wins
+    - England wins
+    values:
+    - 4
+    - 0
+    fallback:
+      type: map
+      country: United Kingdom
+      place: England
+      lat: 52.3555
+      lon: -1.1743
+      span: 12
+      country2: Australia
+      place2: Australia
+      lat2: -25.2744
+      lon2: 133.7751
+      span2: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cattle_feedlot_south_of_Portales%2C_New_Mexico.jpg/1280px-Cattle_feedlot_south_of_Portales%2C_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Quintin Soloviev · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cattle_feedlot_south_of_Portales,_New_Mexico.jpg
-    query: cattle in feedlot
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
+    query: cricket pitch stadium
   chart_check:
-    result: 'not used: 1.6e+06 isn''t in the article; 1e+06 isn''t in the article'
-- title: China warns that an Australia-Philippines defence deal will fuel tensions.
-  source: The New Indian Express
-  url: https://www.newindianexpress.com/world/2026/Nov/26/china-warns-australia-philippines-defence-deal-to-fuel-tensions
+    result: ok
+    template: bars
+- title: An Australian executive avoided jail after billing taxpayers $50,000 for business class flights to China.
+  source: Hindustan Times
+  url: https://www.hindustantimes.com/trending/australian-executive-avoids-jail-after-charging-taxpayers-50-000-for-business-class-flights-to-china-101794212431462.html
   good: false
   trending: false
-  why: ''
-  cat: CONFLICT
+  why: Misuse of public funds directly impacts taxpayer-funded government services and trust.
+  cat: JUSTICE
   visual:
     type: map
-    country: China
-    place: Beijing
-    lat: 39.9042
-    lon: 116.4074
+    country: Australia
+    place: China
+    lat: -25.2744
+    lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG/1280px-Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Staff Sgt. D. Myles Cullen (USAF) · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG
-    query: Chinese flag Beijing
-- title: Australia apologises to LGBTQ veterans for past military discrimination.
-  source: The Straits Times
-  url: https://www.straitstimes.com/asia/australia-apologises-to-lgbtq-veterans-for-past-discrimination-in-the-military
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg/1280px-Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Shwangtianyuan · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg
+    query: airplane interior business class
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: One person is dead following a restaurant shooting in western Sydney.
+  source: Free Press Journal
+  url: https://www.freepressjournal.in/world/australia-restaurant-shooting-leaves-one-dead-in-western-sydney-investigation-underway
   good: false
-  trending: false
+  trending: true
   why: ''
-  cat: SOCIETY
+  cat: JUSTICE
   visual:
-    type: icon
+    type: map
+    country: Australia
+    place: Western Sydney
+    lat: -33.8688
+    lon: 150.9328
+    span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/ANZAC_Parade_from_the_Australian_War_Memorial%2C_Canberra_ACT.jpg/1280px-ANZAC_Parade_from_the_Australian_War_Memorial%2C_Canberra_ACT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thennicke · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:ANZAC_Parade_from_the_Australian_War_Memorial,_Canberra_ACT.jpg
-    query: Australian War Memorial
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg/1280px-Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: MainlyTwelve · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg
+    query: restaurant exterior street
 hashtags:
-- '#VictorianElection'
-- '#ElNino'
-- '#AustraliaPhilippines'
-- '#LGBTVeterans'
-question: Are you ready to cast your vote in the Victorian state election?
+- '#WesternAustralia'
+- '#TheAshes'
+- '#SydneyShooting'
+- '#ChinaFlights'
+question: Should large pastoral stations be sold to charities for conservation rather than farming?
