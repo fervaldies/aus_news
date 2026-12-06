@@ -1,16 +1,78 @@
-date: 2026-11-29
+date: 2026-12-06
 day: Sunday
 news:
-- title: ¿Cómo pueden desaparecer 2.800 personas sin dejar rastro? La interminable búsqueda de los desaparecidos en Australia.
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/nov/29/how-can-they-just-vanish-search-for-australias-missing-persons
+- title: El primer SUV de lujo Wey de GWM en Australia recibe una puesta a punto de suspensión personalizada para el mercado local
+  source: 7NEWS Australia
+  url: https://7news.com.au/motoring/gwms-first-premium-wey-model-in-australia-gets-local-chassis-tune-c-23258021
+  good: false
+  trending: false
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/7172/6428026717_c093858556_b.jpg
+    credit: The National Roads and Motorists' Association · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/54731423@N04/6428026717
+    query: luxury SUV car
+- title: El propietario de terrenos Audrius Macernis, declarado culpable de romper las cañas de pescar de unos adolescentes en Taylor Point
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-05/taylor-point-owner-audrius-macernis-guilty-wilful-damage/107465394
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Taylor Point
+    lat: -16.7933
+    lon: 145.6733
+    span: 3
+    country2: Australia
+    place2: Australia
+    lat2: -25.2744
+    lon2: 133.7751
+    span2: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Syr_Darya_river_%28Qyzylorda_province%29_winter_fishing_2006_00.jpg/1280px-Syr_Darya_river_%28Qyzylorda_province%29_winter_fishing_2006_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Yuriy75 · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Syr_Darya_river_(Qyzylorda_province)_winter_fishing_2006_00.jpg
+    query: fishing rod river
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: El Museo de Queensland suspende su exposición sobre la violencia de la frontera en medio de críticas por censura
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-05/muliti-million-dollar-frontier-violence-exhibition-axed/107457200
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: icon
-- title: Erin Patterson presenta un recurso ante el Tribunal Superior por sus condenas por asesinato con setas.
+    type: map
+    country: Australia
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
+    span: 12
+    country2: Australia
+    place2: Australia
+    lat2: -25.2744
+    lon2: 133.7751
+    span2: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Exterior_of_the_Rotorua_Museum_03.jpg/1280px-Exterior_of_the_Rotorua_Museum_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Rotorua_Museum_03.jpg
+    query: museum building exterior
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: La presunta asesina de las setas, Erin Patterson, presenta un recurso ante el Tribunal Superior
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-11-27/australian-mushroom-murderer-erin-patterson-files-high-court-appeal-bid
   good: false
@@ -20,80 +82,47 @@ news:
   visual:
     type: map
     country: Australia
-    place: Tribunal Superior de Australia
-    lat: -35.2993
-    lon: 149.1278
+    place: High Court of Australia
+    lat: -35.3081
+    lon: 149.1244
     span: 3
+    country2: Australia
+    place2: Australia
+    lat2: -25.2744
+    lon2: 133.7751
+    span2: 25
   photo:
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Barrington_Court_Stables%2C_South_facade.jpg/1280px-Barrington_Court_Stables%2C_South_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit: Martinvl · CC BY-SA 4.0 · Wikimedia Commons
     page: https://commons.wikimedia.org/wiki/File:Barrington_Court_Stables,_South_facade.jpg
     query: court building facade
-- title: Los centros de datos provocan un aumento masivo de 59.500 millones de dólares en el gasto empresarial australiano.
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/business/australian-tech-spending-could-overtake-mining-as-businesses-pour-594bn-into-artificial-intelligence-c-23216976
-  good: false
-  trending: false
-  why: Las nuevas inversiones en infraestructura digital afectan directamente a los precios de la electricidad y al empleo local.
-  cat: ECONOMY
-  visual:
-    type: chart
-    chart: bignum
-    unit: '%'
-    prefix: $
-    decimals: 1
-    source: Australian Bureau of Statistics
-    hedge: false
-    title_en: Australian business capital expenditure
-    so_what_en: Largest increase since 2011
-    value: 59.5
-    label_en: business capital expenditure
-    change_unit: '%'
-    change: 12.2
-    title_es: Gasto de capital de las empresas australianas
-    label_es: gasto de capital de las empresas
-    so_what_es: Mayor aumento desde 2011
-    fallback:
-      type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rack_of_Worldwide_LHC_Computing_Grid.jpg/1280px-Rack_of_Worldwide_LHC_Computing_Grid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Marián Hubinský · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rack_of_Worldwide_LHC_Computing_Grid.jpg
-    query: server racks data centre
-  chart_check:
-    result: ok
-    template: bignum
-- title: Flight Centre advierte a los clientes de que los datos de sus pasaportes quedaron expuestos en una brecha de seguridad.
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/business/flight-centre-data-breach-travel-firm-warns-significant-number-of-records-may-have-been-accessed-c-23215340
-  good: false
-  trending: false
-  why: Los datos expuestos de pasaportes dejan a los ciudadanos afectados vulnerables al robo de identidad.
-  cat: TECH
-  visual:
-    type: icon
-- title: Ken Wyatt se convierte en el primer gobernador indígena de Australia Occidental.
+- title: La senadora liberal de Australia Meridional Leah Blyth se pasa a One Nation
   source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-16/ken-wyatt-named-as-wa-s-first-indigenous-governor/107391360
+  url: https://www.abc.net.au/news/2026-11-26/federal-politics-live-blog-november-26/107427220
   good: false
   trending: false
-  why: ''
+  why: Cambia el equilibrio político y el poder de voto en el Senado.
   cat: POLITICS
   visual:
     type: map
     country: Australia
-    place: Australia Occidental
-    lat: -25.3044
-    lon: 121.661
+    place: Australia Meridional
+    lat: -30.0
+    lon: 135.0
     span: 12
+    country2: Australia
+    place2: Australia
+    lat2: -25.2744
+    lon2: 133.7751
+    span2: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg/1280px-Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: JJ Harrison ( https://www.jjharrison.com.au/ ) · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Australian_House_of_Representatives_-_Parliament_of_Australia.jpg
-    query: parliament building australia
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jordanian_Parliament_Dome_Building_in_Amman%2C_2024.jpg/1280px-Jordanian_Parliament_Dome_Building_in_Amman%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Makeandtoss · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Jordanian_Parliament_Dome_Building_in_Amman,_2024.jpg
+    query: parliament building dome
 hashtags:
+- '#WeySUV'
+- '#TaylorPoint'
+- '#QueenslandMuseum'
 - '#ErinPatterson'
-- '#FlightCentre'
-- '#KenWyatt'
-- '#TribunalSuperior'
-question: Como pueden las autoridades mejorar la busqueda continua de personas desaparecidas?
+question: ¿Crees que las puestas a punto locales mejoran los SUV extranjeros para las carreteras?
