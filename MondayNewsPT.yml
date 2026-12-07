@@ -1,99 +1,122 @@
-date: 2026-11-30
+date: 2026-12-07
 day: Monday
 news:
-- title: Garimpeiro passa anos tentando abrir rocha pesada, mas cientistas revelam que era um meteorito raro
-  source: Business Today
-  url: https://www.businesstoday.in/science/story/gold-hunter-finds-17-kg-rock-in-australia-tries-to-break-it-open-scientists-reveal-it-was-a-meteorite-570158-2026-11-30
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: icon
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/4/40/Opportunity_-_meteorito.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: NASA / JPL / Opportunity · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Opportunity_-_meteorito.png
-    query: meteorite rock
-- title: Austrália Ocidental sofre com onda de calor extremo enquanto estados do leste se preparam para fortes chuvas e frio
+- title: Governo de Anthony Albanese vê voto primário despencar enquanto Coalizão dispara à frente
   source: PerthNow
-  url: https://www.perthnow.com.au/news/western-australia-swelters-under-extreme-heatwave-as-eastern-states-brace-for-rain-and-cold-c-23229140
-  good: false
-  trending: false
-  why: Ondas de calor extremo e tempestades severas ameaçam casas, segurança e rotinas diárias.
-  cat: WEATHER
-  visual:
-    type: map
-    country: Australia
-    place: Austrália Ocidental
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/1/12/Cracked_earth_-_Flickr_-_Al_Jazeera_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Al Jazeera English · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cracked_earth_-_Flickr_-_Al_Jazeera_English.jpg
-    query: dry cracked earth
-- title: Tribunal federal bloqueia projeto de mineração no deserto de Mojave, na Califórnia, para proteger habitats de animais silvestres
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/us/federal-court-blocks-australian-companys-gold-mining-plans-inside-californias-mojave-national-preserve-rejects-us-governments-bid-to-lift-colosseum-mine-restrictions-over-habitat-destruction-and-threats-to-wildlife-and-air-quality/articleshow/136209902.cms
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: United States of America
-    place: Deserto de Mojave
-    lat: 35.0
-    lon: -115.5
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Anza-Borrego_Desert_State_Park_landscape_-_2022-12.jpg/1280px-Anza-Borrego_Desert_State_Park_landscape_-_2022-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: John D. from Pasadena, USA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Anza-Borrego_Desert_State_Park_landscape_-_2022-12.jpg
-    query: desert landscape
-- title: Conservadores devem formar governo no segundo estado mais populoso da Austrália
-  source: Deccan Chronicle
-  url: https://www.deccanchronicle.com/world/australia-and-new-zealand/conservatives-set-to-win-government-in-australias-second-most-populous-state-2008834
+  url: https://www.perthnow.com.au/news/politics/federal-politics/australia-politics-live-updates-anthony-albanese-governments-primary-vote-crashes-as-coalition-jumps-ahead-c-23260814
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
-    type: map
-    country: Australia
-    place: Victoria
-    lat: -37.8136
-    lon: 144.9631
-    span: 12
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament building
-  chart_check:
-    result: 'not used: a quoted sentence isn''t in the article'
-- title: Austrália sanciona dois suspeitos ligados a ataques incendiários apoiados pelo Irã contra sinagogas em Melbourne e Sydney
-  source: ANI (Asian News International)
-  url: https://www.aninews.in/news/world/asia/australia-sanctions-two-suspects-behind-irgc-backed-melbourne-synagogue-and-sydney-arson-attacks20261127101954/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg/1280px-Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: JJ Harrison ( https://www.jjharrison.com.au/ ) · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Australian_House_of_Representatives_-_Parliament_of_Australia.jpg
+    query: Australian Parliament House
+- title: Jardim perto de Sydney pode abrigar a macadâmia cultivada mais antiga do mundo
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590
   good: false
   trending: false
-  why: Sanções de segurança destacam o aumento de ameaças domésticas e tensões internacionais que afetam as comunidades locais.
-  cat: WORLD
+  why: ''
+  cat: SCIENCE
   visual:
     type: map
     country: Australia
-    place: Melbourne
-    lat: -37.8136
-    lon: 144.9631
+    place: Sydney
+    lat: -33.8688
+    lon: 151.2093
     span: 3
-    country2: Australia
-    place2: Sydney
-    lat2: -33.8688
-    lon2: 151.2093
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Slovak_Police_Tape_Texture_-_POL%C3%8DCIA_VSTUP_ZAK%C3%81ZAN%C3%9D.png/1280px-Slovak_Police_Tape_Texture_-_POL%C3%8DCIA_VSTUP_ZAK%C3%81ZAN%C3%9D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: JankoGranko · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Slovak_Police_Tape_Texture_-_POL%C3%8DCIA_VSTUP_ZAK%C3%81ZAN%C3%9D.png
-    query: police tape
+    url: https://upload.wikimedia.org/wikipedia/commons/9/96/Macadamia_nuts_on_tree.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: MorePix · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Macadamia_nuts_on_tree.JPG
+    query: macadamia tree nuts
+- title: Um ano após ataque terrorista em Bondi, diretor judeu diz que trauma está ressurgindo
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-07/moriah-college-sydney-on-school-security-after-bondi-shooting/107420450
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 1
+    source: NSW Police
+    hedge: false
+    title_en: Hate crimes against Jewish people
+    labels_en:
+    - '2020'
+    - '2025'
+    - '2026'
+    values:
+    - 40
+    - 841
+    - 287
+    title_pt: Crimes de ódio contra judeus
+    labels_pt:
+    - '2020'
+    - '2025'
+    - '2026'
+    fallback:
+      type: map
+      country: Australia
+      place: Bondi
+      lat: -33.8915
+      lon: 151.2767
+      span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Coogee_Beach_Sydney_%2820571172008%29.jpg/1280px-Coogee_Beach_Sydney_%2820571172008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Lenny K Photography from Sydney, Australia · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Coogee_Beach_Sydney_(20571172008).jpg
+    query: Sydney beach memorial
+  chart_check:
+    result: ok
+    template: bars
+- title: Vazamento revela que torre de controle de tráfego aéreo digital no Aeroporto de Western Sydney tem falhas graves
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208
+  good: false
+  trending: false
+  why: As falhas de segurança nos aeroportos ameaçam diretamente a vida dos viajantes comuns.
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Australia
+    place: Western Sydney Airport
+    lat: -33.8833
+    lon: 150.7167
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg/1280px-The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Harrison Keely · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg
+    query: air traffic control tower
+  chart_check:
+    result: 'not used: then vs now needs two dates and 1–3 things'
+- title: Surfista de 22 anos morto em ataque de tubarão na praia de Narooma chega a cinco ataques fatais este ano
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/rest-of-world/22-year-old-surfer-killed-in-shark-attack-at-australias-narooma-beach-fifth-fatal-attack-this-year/articleshow/136504632.cms
+  good: false
+  trending: true
+  why: O aumento dos ataques de tubarão aumenta os riscos para quem nada nas praias locais.
+  cat: SPORT
+  visual:
+    type: map
+    country: Australia
+    place: Narooma
+    lat: -36.2167
+    lon: 150.1333
+    span: 3
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/d/db/Miami_Beach_-_Ocean_Surf_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Curt Teich &amp; Co., Chicago (publisher) · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Surf_Hotel.jpg
+    query: ocean surf beach
+  chart_check:
+    result: 'not used: 5 isn''t in the article; 4 isn''t in the article'
