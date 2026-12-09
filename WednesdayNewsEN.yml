@@ -1,93 +1,109 @@
-date: 2026-12-02
+date: 2026-12-09
 day: Wednesday
 news:
-- title: Australia's oldest surviving WWII veteran Colin Wagener celebrates his 109th birthday
-  source: 7NEWS Australia
-  url: https://7news.com.au/news/colin-wagener-australias-oldest-surviving-wwii-veteran-marks-109th-birthday-c-23243233
+- title: Follow all the action and live scores from day one of the first test between Australia and New Zealand in Perth.
+  source: News18
+  url: https://www.news18.com/cricket/australia-vs-new-zealand-1st-test-live-score-day-1-commentary-timeline-aus-nz-2026-perth-liveblog-10458746.html
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: map
+    country: Australia
+    place: Perth
+    lat: -31.9505
+    lon: 115.8605
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
+    query: cricket stadium pitch
+  chart_check:
+    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
+- title: Australia Post apologises after a data breach shatters customer trust.
+  source: The Canberra Times
+  url: https://www.canberratimes.com.au/story/9405759/trust-breached-australia-post-apologises-for-hack/
+  good: false
+  trending: false
+  why: Personal data breaches expose customers to potential identity theft and fraud.
+  cat: BUSINESS
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gilmore_Car_Museum%2C_Hickory_Corners%2C_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG/1280px-Gilmore_Car_Museum%2C_Hickory_Corners%2C_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Kremerbi · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Gilmore_Car_Museum,_Hickory_Corners,_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG
+    query: postal delivery truck
+  chart_check:
+    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
+- title: A Sydney accountant is facing allegations of spying for China.
+  source: The Straits Times
+  url: https://www.straitstimes.com/asia/australianz/australia-says-china-spying-allegations-against-sydney-accountant-very-serious
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Sydney
+    lat: -33.8688
+    lon: 151.2093
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
+    query: courthouse building exterior
+  chart_check:
+    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
+- title: Australia's most populous state bans smart glasses in public schools.
+  source: The Star
+  url: https://www.thestar.com.my/tech/tech-news/2026/12/09/australia039s-most-populous-state-bans-smart-glasses-in-public-schools
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: number
-    number: '109'
-    label: years of age
-- title: Australia increases visa fees for students applying from within the country
-  source: CNBC TV18
-  url: https://www.cnbctv18.com/education/australia-raises-visa-costs-for-students-applying-from-within-the-country-20046497.htm
-  good: false
-  trending: false
-  why: Higher visa costs directly increase the financial burden on international students.
-  cat: ECONOMY
-  visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  chart_check:
-    result: 'not used: then vs now needs two dates and 1–3 things'
-- title: Qantas flight QF21 turns back and lands safely after an engine issue in Melbourne
-  source: Business Today
-  url: https://www.businesstoday.in/world/story/qantas-flight-qf21-turns-back-after-engine-lining-found-on-melbourne-runway-lands-8-hours-32-minutes-later-570687-2026-12-02
-  good: false
-  trending: false
-  why: ''
-  cat: TRANSPORT
-  visual:
-    type: map
-    country: Australia
-    place: Melbourne
-    lat: -37.8136
-    lon: 144.9631
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Boeing_Commercial_Airplanes_former_headquarters_in_Renton%2C_WA_-_November_2021.jpg/1280px-Boeing_Commercial_Airplanes_former_headquarters_in_Renton%2C_WA_-_November_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: SmartAn01 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Boeing_Commercial_Airplanes_former_headquarters_in_Renton,_WA_-_November_2021.jpg
-    query: commercial airplane
-- title: A former South Australian school principal and her husband are accused of $76,000 in education fraud
-  source: 7NEWS Australia
-  url: https://7news.com.au/news/crime/former-south-australian-school-principal-melanie-bennett-and-groundskeeper-husband-kyle-bennett-accused-of-76000-education-fraud-c-23244390
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: Australia
-    place: South Australia
-    lat: -30.0
-    lon: 135.0
+    place: New South Wales
+    lat: -31.2532
+    lon: 146.9211
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/CourthousePostOfficeTampa01.jpg/1280px-CourthousePostOfficeTampa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Ebyabe · CC BY 2.5 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:CourthousePostOfficeTampa01.jpg
-    query: courthouse building
-- title: Australian accused murderer Erin Patterson files a High Court appeal
-  source: U.S. News & World Report
-  url: https://www.usnews.com/news/world/articles/2026-11-27/australian-mushroom-murderer-erin-patterson-files-high-court-appeal-bid
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_04.jpg/1280px-A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Harrison Keely · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County,_North_Carolina_04.jpg
+    query: modern school classroom
+  chart_check:
+    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
+- title: An Australian surfer has died following a suspected shark attack off the New South Wales coast.
+  source: The News International
+  url: https://www.thenews.com.pk/latest/1426668-australian-surfer-killed-in-suspected-shark-attack-in-new-south-wales-coast
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
-    place: High Court of Australia
-    lat: -35.3082
-    lon: 149.1244
-    span: 3
+    place: New South Wales coast
+    lat: -32.0
+    lon: 152.5
+    span: 6
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Joe Ravi · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg
-    query: court building
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sandy_Beach%2C_Molloy_Island%2C_2015_%2801%29.JPG/1280px-Sandy_Beach%2C_Molloy_Island%2C_2015_%2801%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Bahnfrend · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Sandy_Beach,_Molloy_Island,_2015_(01).JPG
+    query: empty sandy beach
+  chart_check:
+    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
 hashtags:
-- '#ColinWagener'
-- '#Qantas'
-- '#ErinPatterson'
-- '#SouthAustralia'
-question: What is your secret to living a long and healthy life like Colin Wagener?
+- '#AustraliaVsNewZealand'
+- '#AustraliaPost'
+- '#SydneyAccountant'
+- '#SmartGlasses'
+question: Who do you think will win day one of the first test match in Perth?
