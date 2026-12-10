@@ -1,115 +1,112 @@
-date: 2026-11-26
+date: 2026-12-10
 day: Thursday
 news:
-- title: Northern Star nombra a de Bruin como director financiero para impulsar la recuperación
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4012281-australias-northern-star-appoints-de-bruin-cfo-amid-turnaround-push
+- title: Australia insta a una acción global contra la creciente ola de ciberataques impulsados por inteligencia artificial
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/articleshow/136610266.cms
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Carl Lender from Sunrise, USA · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+    query: server rack datacenter
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: Documentos gubernamentales revelan que Australia teme que China haya probado un misil del fin del mundo en el Pacífico
+  source: Malay Mail
+  url: https://www.malaymail.com/news/world/2026/12/10/australia-fears-china-tested-missile-for-weapon-of-mass-destruction-in-the-pacific-govt-documents-reveal/246657
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: China
+    place: Océano Pacífico
+    lat: -10.0
+    lon: 170.0
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png/1280px-Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: John Fredrick Thomas Jane · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png
+    query: warship at sea
+- title: Australia exige explicaciones a Pakistán tras un ataque a la mina Reko Diq
+  source: NewsBytes
+  url: https://www.newsbytesapp.com/news/world/australia-demands-pakistan-transparency-after-reko-diq-mine-attack/tldr
+  good: false
+  trending: false
+  why: ''
+  cat: WORLD
+  visual:
+    type: map
+    country: Pakistan
+    place: Reko Diq
+    lat: 29.2833
+    lon: 62.9167
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Open_pit_mine.jpg/1280px-Open_pit_mine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Irene2005 · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Open_pit_mine.jpg
+    query: open pit mine
+  chart_check:
+    result: 'not used: 9 isn''t in the article; 0 isn''t in the article'
+- title: El ministro de Economía demanda a inversores de Northern Minerals vinculados a China por riesgos de seguridad
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3428749/
   good: false
   trending: false
   why: ''
   cat: BUSINESS
   visual:
-    type: icon
-- title: Virgin Australia se enfrenta a retrasos de pasajeros mientras el sindicato planea huelgas
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-26/virgin-australia-workers-industrial-action/107428072
+    type: map
+    country: Australia
+    place: Northern Minerals
+    lat: -16.0
+    lon: 128.0
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg/1280px-Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Tmy350 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg
+    query: rare earth mine
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: Australia defiende su prohibición de las redes sociales para menores de 16 años mientras TikTok recibe su primera multa
+  source: 7NEWS Australia
+  url: https://7news.com.au/sunrise/one-year-of-the-social-media-ban-government-defends-expense-as-tiktok-hit-with-first-fine-c-23278173
   good: false
   trending: false
   why: ''
-  cat: TRANSPORT
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aircraft_at_Mogadishu_Airport.jpg/1280px-Aircraft_at_Mogadishu_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: AMISOM/Omar Abdisalan · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Aircraft_at_Mogadishu_Airport.jpg
-    query: commercial airplane tarmac
-- title: Devastada por los incendios forestales, los equidnas de una isla australiana sobrevivieron contra todo pronóstico
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/science/nature/an-australian-island-lost-98-of-its-vegetation-in-devastating-bushfires-now-indigenous-rangers-are-finding-signs-that-its-echidna-population-survived-after-years-of-conservation-efforts/articleshow/135996215.cms
-  good: false
-  trending: false
-  why: ''
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Australia
-    place: Kangaroo Island
-    lat: -35.85
-    lon: 137.21
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Eucalyptus_crebra_post_bushfire_7th_Brigade_Park_Chermside_P1040013.jpg/1280px-Eucalyptus_crebra_post_bushfire_7th_Brigade_Park_Chermside_P1040013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: John Robert McPherson · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Eucalyptus_crebra_post_bushfire_7th_Brigade_Park_Chermside_P1040013.jpg
-    query: eucalyptus forest bushfire
-- title: Ken Wyatt se convierte en el primer gobernador indígena de Australia Occidental
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-16/ken-wyatt-named-as-wa-s-first-indigenous-governor/107391360
-  good: false
-  trending: false
-  why: Es la primera vez que una persona indígena ocupa el cargo más alto del estado.
-  cat: POLITICS
-  visual:
-    type: map
-    country: Australia
-    place: Australia Occidental
-    lat: -25.33
-    lon: 122.42
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg/1280px-Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: JJ Harrison ( https://www.jjharrison.com.au/ ) · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Australian_House_of_Representatives_-_Parliament_of_Australia.jpg
-    query: parliament building australia
-- title: Nicola Forrest dona 500 millones de dólares para empoderar a niños indígenas y mujeres emprendedoras
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/rest-of-world/australian-billionaire-nicola-forrest-donated-around-500-million-to-her-new-foundation-the-money-will-support-indigenous-children-and-women-entrepreneurs/articleshow/135790938.cms
-  good: false
-  trending: false
-  why: Esta financiación masiva impacta directamente en el apoyo a las comunidades locales y en los programas para empresas indígenas.
   cat: SOCIETY
   visual:
-    type: chart
-    chart: bars
-    unit: million
-    prefix: $
-    decimals: 1
-    source: Coaxial Foundation
-    hedge: false
-    title_en: Coaxial Foundation partnership funding
-    labels_en:
-    - Antler
-    - Cape York Partnership
-    - SNAICC
-    values:
-    - 30.0
-    - 30.0
-    - 7.1
-    title_es: Financiación de la alianza de Coaxial Foundation
-    labels_es:
-    - Antler
-    - Cape York Partnership
-    - SNAICC
-    unit_es: millones
-    fallback:
-      type: map
-      country: Australia
-      place: Australia
-      lat: -25.27
-      lon: 133.78
-      span: 25
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Indigenous_community_of_the_Hope_Vale_Mission%2C_taken_by_George_Schwarz%2C_circa_1901.jpg/1280px-Indigenous_community_of_the_Hope_Vale_Mission%2C_taken_by_George_Schwarz%2C_circa_1901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Schwarz, Georg Heinrich (1868-1959) · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Indigenous_community_of_the_Hope_Vale_Mission,_taken_by_George_Schwarz,_circa_1901.jpg
-    query: indigenous children australia
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Land Rover MENA · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+    query: smartphone screen app
   chart_check:
-    result: ok
-    template: bars
+    result: 'not used: 0 isn''t in the article'
 hashtags:
-- '#NorthernStar'
-- '#VirginAustralia'
-- '#KenWyatt'
-- '#NicolaForrest'
-question: ¿Podrá el nuevo director financiero reflotar con éxito a Northern Star?
+- '#Ciberataques'
+- '#RekoDiq'
+- '#NorthernMinerals'
+- '#ProhibicionRedesSociales'
+question: Deberían los gobiernos hacer más para proteger a las empresas de los ciberataques de inteligencia artificial?
