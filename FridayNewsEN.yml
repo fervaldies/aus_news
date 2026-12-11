@@ -1,51 +1,27 @@
-date: 2026-12-04
+date: 2026-12-11
 day: Friday
 news:
-- title: Childhood food allergies drop in Australia after updated infant feeding guidelines
-  source: News-Medical.net
-  url: https://www.news-medical.net/news/20261203/Australian-childhood-food-allergies-fall-following-updated-infant-feeding-guidelines.aspx
+- title: Crypto and gold micro-investing app Bamboo collapses into administration
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/crypto-and-gold-micro-investing-app-bamboo-collapses-into-voluntary-administration-c-23286599
   good: false
   trending: false
-  why: Updated infant feeding guidelines successfully reduce childhood food allergies.
-  cat: HEALTH
+  why: Users risk losing their savings when a micro-investing platform collapses.
+  cat: ECONOMY
   visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    type: icon
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Baby_eating_foods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Priyamurugesan2306 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Baby_eating_foods.jpg
-    query: baby eating food
-- title: The Albanese government is stalling on a global nuclear weapons ban despite a 2018 promise
+    url: https://live.staticflickr.com/7480/16158900129_a9ae6518bb_b.jpg
+    credit: QuidoX · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/39341083@N02/16158900129
+    query: gold coins smartphone
+- title: Undelivered groceries and frozen accounts show how the Woolworths cyber attack hurts vulnerable Australians
   source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise
+  url: https://www.theguardian.com/business/2026/dec/11/woolworths-cyber-attack-impact-elderly-vunerable-australia-hacks
   good: false
   trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: Australia
-    place: Canberra
-    lat: -35.2809
-    lon: 149.13
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canberra_%28AU%29%2C_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg/1280px-Canberra_%28AU%29%2C_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Canberra_(AU),_Commonwealth_Avenue_Bridge_--_2019_--_1811.jpg
-    query: Parliament House Canberra
-- title: Family of killed Australian aid worker Zomi Frankcom to take legal action against Israel
-  source: 7NEWS Australia
-  url: https://7news.com.au/news/conflict/grieving-family-to-legally-challenge-israel-after-australian-aid-worker-zomi-frankcom-killed-in-2024-gaza-bombing-c-23231609
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
+  why: Cyber attacks can disrupt food access and freeze customer bank accounts.
+  cat: TECH
   visual:
     type: map
     country: Australia
@@ -54,51 +30,70 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: 颐园居 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg
-    query: court building exterior
-- title: Australian Defence Force sexual violence inquiry begins with nothing off the table
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-28/australian-military-sexual-violence-inquiry-to-begin/107422632
+    url: https://upload.wikimedia.org/wikipedia/commons/1/13/Big_M_Supermarkets_Grocery_Bag_%26_Gift_Card.JPG
+    credit: Googoo85 · CC BY-SA 3.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=23170779
+    query: supermarket grocery bags
+- title: One year into the under-16s social media ban, the government defends the move as TikTok cops its first fine
+  source: 7NEWS Australia
+  url: https://7news.com.au/sunrise/one-year-of-the-social-media-ban-government-defends-expense-as-tiktok-hit-with-first-fine-c-23278173
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    type: number
+    number: '16'
+    label: under years ban
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg/1280px-The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Treydallas3 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:The_Virginia_Military_Institute%27s_Barracks_at_Sunset.jpg
-    query: military barracks building
-- title: Australian woman's calf rescue grows into a sanctuary that has rehomed 500 cattle
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg
+    query: smartphone social media
+- title: An Australian conservation charity paid over $4 million for the former Wooleen sheep station to protect 228 wildlife species
   source: Times of India
-  url: https://timesofindia.indiatimes.com/world/rest-of-world/an-australian-woman-rescued-two-newborn-dairy-calves-from-slaughter-in-2020-six-years-later-one-of-them-stands-192-cm-tall-and-the-rescue-organisation-he-inspired-has-rehomed-more-than-500-cattle/articleshow/136363220.cms
-  good: true
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+  good: false
   trending: false
   why: ''
-  cat: GOOD NEWS
+  cat: CLIMATE
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
+    place: Wooleen Station
+    lat: -27.15
+    lon: 116.15
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/8739/28315588160_b9a33ae260_b.jpg
+    credit: Queensland State Archives · Public domain · Flickr
+    page: https://www.flickr.com/photos/60455048@N02/28315588160
+    query: arid sheep station
+- title: Batik Air launches daily Melbourne flights as Malaysia courts Australian travellers
+  source: Malay Mail
+  url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
+  good: false
+  trending: false
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Australia
+    place2: Malaysia
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    lat2: 3.139
+    lon2: 101.6869
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/6/60/Francis_Daniel_Devlan_-_Cows_in_Pasture_-_1918.539.1_-_Reading_Public_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Francis Devlan · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Francis_Daniel_Devlan_-_Cows_in_Pasture_-_1918.539.1_-_Reading_Public_Museum.jpg
-    query: cows in pasture
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flying_Airplane_in_the_Sky.jpg/1280px-Flying_Airplane_in_the_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: BhuyanBhaskar · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Flying_Airplane_in_the_Sky.jpg
+    query: airplane in flight
 hashtags:
-- '#InfantFeeding'
-- '#AlbaneseGovernment'
-- '#ZomiFrankcom'
-- '#AustralianDefenceForce'
-question: Should parents change how they introduce early allergens based on these findings?
+- '#Bamboo'
+- '#Woolworths'
+- '#Wooleen'
+- '#BatikAir'
+question: What are your thoughts on the collapse of the crypto and gold micro-investing app Bamboo?
