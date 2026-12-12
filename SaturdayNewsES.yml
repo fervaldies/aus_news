@@ -1,32 +1,46 @@
-date: 2026-12-05
+date: 2026-12-12
 day: Saturday
 news:
-- title: Una familia vende su inmensa granja ovina de 129.000 hectáreas en Australia Occidental por más de 4 millones de dólares a una organización benéfica de protección de la fauna
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/a-family-that-spent-nearly-40-years-caring-for-a-former-sheep-station-in-western-australia-has-sold-the-129000-hectare-property-for-more-than-a4-million-to-a-charity-that-plans-to-protect-its-wildlife/articleshow/136421077.cms
+- title: La policía asume ahora que la madre desaparecida en Australia del Sur, Trisha Graf, ha sido asesinada.
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/missing-sa-mother-trisha-graf-now-presumed-murdered-police-say-c-23289920
   good: false
-  trending: true
-  why: ''
-  cat: BUSINESS
+  trending: false
+  why: Determina la seguridad pública y la confianza de la comunidad en las investigaciones policiales.
+  cat: JUSTICE
   visual:
     type: map
     country: Australia
-    place: Australia Occidental
-    lat: -25.3297
-    lon: 122.3789
+    place: Australia del Sur
+    lat: -30.0
+    lon: 135.0
     span: 25
   photo:
-    url: https://live.staticflickr.com/8739/28315588160_b9a33ae260_b.jpg
-    credit: Queensland State Archives · Public domain · Flickr
-    page: https://www.flickr.com/photos/60455048@N02/28315588160
-    query: arid sheep station
-- title: Un tribunal rechaza una defensa y ordena la devolución de un niño a Australia
-  source: The New Zealand Herald
-  url: https://www.nzherald.co.nz/nz/family-court-rejects-grave-risk-defence-orders-child-be-returned-to-australia/AYMCSGPOQ5AOLGNAUZS7FPKBT4/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/NYPD_Crime_Scene_Tape_007.jpg/1280px-NYPD_Crime_Scene_Tape_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Kidfly182 · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_007.jpg
+    query: police tape crime scene
+- title: Australia queda emparejada con España para el Mundial femenino.
+  source: The Straits Times
+  url: https://www.straitstimes.com/sport/football/australias-montemurro-relishing-opportunity-to-face-spain-at-womens-world-cup
   good: false
-  trending: true
-  why: Las disputas transfronterizas sobre la custodia de menores afectan a los derechos y obligaciones legales familiares.
-  cat: JUSTICE
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg/1280px-Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Haruhi8 · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg
+    query: soccer stadium pitch
+- title: Un grupo conservacionista australiano compra una enorme antigua granja ovina para proteger 228 especies de fauna.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
@@ -35,99 +49,46 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
-    query: courthouse building exterior
-- title: Documentos secretos revelan que Inglaterra investigó a Australia por manipulación de la pelota durante las Ashes
-  source: NewsX
-  url: https://www.newsx.com/sports/we-finally-got-some-proof-englands-secret-ball-tampering-investigation-against-australia-during-ashes-revealed-297079/
-  good: false
-  trending: true
-  why: ''
-  cat: SPORT
-  visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: The Guardian
-    hedge: false
-    title_en: Ashes cricket series match results
-    labels_en:
-    - Australia wins
-    - England wins
-    values:
-    - 4
-    - 0
-    title_es: Resultados de los partidos de la serie de críquet Ashes
-    labels_es:
-    - Australia gana
-    - Inglaterra gana
-    fallback:
-      type: map
-      country: United Kingdom
-      place: Inglaterra
-      lat: 52.3555
-      lon: -1.1743
-      span: 12
-      country2: Australia
-      place2: Australia
-      lat2: -25.2744
-      lon2: 133.7751
-      span2: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
-    query: cricket pitch stadium
-  chart_check:
-    result: ok
-    template: bars
-- title: Un alto cargo australiano evita la cárcel tras cargar al contribuyente 50.000 dólares en vuelos en clase preferente a China
-  source: Hindustan Times
-  url: https://www.hindustantimes.com/trending/australian-executive-avoids-jail-after-charging-taxpayers-50-000-for-business-class-flights-to-china-101794212431462.html
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lorraine_Saltmarsh_-_Bushland_Glow_%28c._1990s%29.png/1280px-Lorraine_Saltmarsh_-_Bushland_Glow_%28c._1990s%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Lorraine Saltmarsh · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Lorraine_Saltmarsh_-_Bushland_Glow_(c._1990s).png
+    query: australian bushland landscape
+- title: Rescatado de un lodazal en unas obras, el cachorro de koala Sprinkles se recupera favorablemente.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms
   good: false
   trending: false
-  why: El mal uso de los fondos públicos afecta directamente a los servicios gubernamentales financiados por los contribuyentes y a la confianza.
-  cat: JUSTICE
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_Love_My_Moms.png/1280px-I_Love_My_Moms.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Silverish Lily · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:I_Love_My_Moms.png
+    query: cute koala eucalyptus
+- title: Se aprueban en Australia Occidental nuevas leyes de confinamiento de gatos para proteger la fauna local.
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-11-27/wa-cat-laws-designed-to-stop-roaming-pass-state-parliament/107432746
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
-    place: China
-    lat: -25.2744
-    lon: 133.7751
+    place: Australia Occidental
+    lat: -27.6728
+    lon: 121.6283
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg/1280px-Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Shwangtianyuan · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Business_class_seat_of_Business_class_seat_of_CR400AF-BZ-2249.jpg
-    query: airplane interior business class
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Una persona muere tras un tiroteo en un restaurante en el oeste de Sídney
-  source: Free Press Journal
-  url: https://www.freepressjournal.in/world/australia-restaurant-shooting-leaves-one-dead-in-western-sydney-investigation-underway
-  good: false
-  trending: true
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: Australia
-    place: Sídney Occidental
-    lat: -33.8688
-    lon: 150.9328
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg/1280px-Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: MainlyTwelve · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Little_Prince_Restaurant_Exterior_%E2%80%93_August_2023_%E2%80%93_by_MainlyTwelve.jpg
-    query: restaurant exterior street
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg/1280px-Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: HamimTalukderSoton · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg
+    query: domestic cat outdoors
 hashtags:
+- '#TrishaGraf'
+- '#MundialFemenino'
+- '#KoalaSprinkles'
 - '#AustraliaOccidental'
-- '#ElAshes'
-- '#TiroteoSidney'
-- '#VuelosChina'
-question: ¿Deberían venderse las grandes estaciones pastorales a ONGs de conservación en vez de para agricultura?
+question: Debe la policia continuar buscando a personas desaparecidas incluso cuando se presume asesinato?
