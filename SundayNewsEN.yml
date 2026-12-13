@@ -1,13 +1,13 @@
-date: 2026-12-06
+date: 2026-12-13
 day: Sunday
 news:
-- title: GWM's first luxury Wey SUV in Australia receives a custom local suspension tune
-  source: 7NEWS Australia
-  url: https://7news.com.au/motoring/gwms-first-premium-wey-model-in-australia-gets-local-chassis-tune-c-23258021
+- title: Australia is sweltering through its second heatwave in just two weeks.
+  source: The Canberra Times
+  url: https://www.canberratimes.com.au/story/9408145/australia-swelters-through-second-heatwave-in-two-weeks/
   good: false
   trending: false
   why: ''
-  cat: TRANSPORT
+  cat: WEATHER
   visual:
     type: map
     country: Australia
@@ -16,113 +16,76 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://live.staticflickr.com/7172/6428026717_c093858556_b.jpg
-    credit: The National Roads and Motorists' Association · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/54731423@N04/6428026717
-    query: luxury SUV car
-- title: Landowner Audrius Macernis found guilty of breaking teenage boys' fishing rods at Taylor Point
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dry_and_parched_earth_in_the_badlands_of_South_Dakota%2C_8b27697a.jpg/1280px-Dry_and_parched_earth_in_the_badlands_of_South_Dakota%2C_8b27697a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Arthur Rothstein · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Dry_and_parched_earth_in_the_badlands_of_South_Dakota,_8b27697a.jpg
+    query: parched dry earth
+- title: Australia and New Zealand battle it out on day five of the first Test in Perth.
   source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-05/taylor-point-owner-audrius-macernis-guilty-wilful-damage/107465394
+  url: https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: SPORT
   visual:
     type: map
     country: Australia
-    place: Taylor Point
-    lat: -16.7933
-    lon: 145.6733
+    place: Perth
+    lat: -31.9505
+    lon: 115.8605
     span: 3
-    country2: Australia
-    place2: Australia
-    lat2: -25.2744
-    lon2: 133.7751
-    span2: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Syr_Darya_river_%28Qyzylorda_province%29_winter_fishing_2006_00.jpg/1280px-Syr_Darya_river_%28Qyzylorda_province%29_winter_fishing_2006_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Yuriy75 · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Syr_Darya_river_(Qyzylorda_province)_winter_fishing_2006_00.jpg
-    query: fishing rod river
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Queensland Museum pauses its frontier violence exhibition amid censorship backlash
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-05/muliti-million-dollar-frontier-violence-exhibition-axed/107457200
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
+    query: cricket pitch stadium
+- title: AFL CEO Andrew Dillon shares his long-term plan to grow footy in India.
+  source: Free Press Journal
+  url: https://www.freepressjournal.in/sports/fpj-exclusive-afl-ceo-andrew-dillon-reveals-long-term-plan-to-grow-australian-rules-football-in-india-recalls-interaction-with-pm-modi
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Queensland
-    lat: -20.9176
-    lon: 142.7028
-    span: 12
-    country2: Australia
-    place2: Australia
-    lat2: -25.2744
-    lon2: 133.7751
-    span2: 25
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Exterior_of_the_Rotorua_Museum_03.jpg/1280px-Exterior_of_the_Rotorua_Museum_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Krzysztof Golik · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Rotorua_Museum_03.jpg
-    query: museum building exterior
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Alleged mushroom murderer Erin Patterson launches a High Court appeal
-  source: U.S. News & World Report
-  url: https://www.usnews.com/news/world/articles/2026-11-27/australian-mushroom-murderer-erin-patterson-files-high-court-appeal-bid
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/1280px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Marie-Lan Nguyen · CC BY 2.5 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg
+    query: cricket bat ball
+- title: Australian Racing Hall of Fame icon Neville Begg has died at 95.
+  source: 7NEWS Australia
+  url: https://7news.com.au/sport/horse-racing/australian-racing-hall-of-fame-icon-neville-begg-dies-aged-95-c-23234828
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: High Court of Australia
-    lat: -35.3081
-    lon: 149.1244
-    span: 3
-    country2: Australia
-    place2: Australia
-    lat2: -25.2744
-    lon2: 133.7751
-    span2: 25
+    type: number
+    number: '95'
+    label: years of age
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Barrington_Court_Stables%2C_South_facade.jpg/1280px-Barrington_Court_Stables%2C_South_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Martinvl · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Barrington_Court_Stables,_South_facade.jpg
-    query: court building facade
-- title: South Australian Liberal senator Leah Blyth defects to One Nation
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-26/federal-politics-live-blog-november-26/107427220
+    url: https://live.staticflickr.com/4194/34531753451_14559081d3_b.jpg
+    credit: Carine06 · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/43555660@N00/34531753451
+    query: racehorse trophy cup
+- title: A conservation group bought a huge sheep station to protect over 200 wildlife species.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
   good: false
   trending: false
-  why: Changes the political balance and voting power in the Senate.
-  cat: POLITICS
+  why: Protects endangered species and habitats from commercial land degradation.
+  cat: CLIMATE
   visual:
-    type: map
-    country: Australia
-    place: South Australia
-    lat: -30.0
-    lon: 135.0
-    span: 12
-    country2: Australia
-    place2: Australia
-    lat2: -25.2744
-    lon2: 133.7751
-    span2: 25
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jordanian_Parliament_Dome_Building_in_Amman%2C_2024.jpg/1280px-Jordanian_Parliament_Dome_Building_in_Amman%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Makeandtoss · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Jordanian_Parliament_Dome_Building_in_Amman,_2024.jpg
-    query: parliament building dome
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg/1280px-Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Megaurab09 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg
+    query: vast grassland landscape
 hashtags:
-- '#WeySUV'
-- '#TaylorPoint'
-- '#QueenslandMuseum'
-- '#ErinPatterson'
-question: Do you think local suspension tunes improve foreign SUVs for Australian roads?
+- '#AndrewDillon'
+- '#NevilleBegg'
+- '#PerthTest'
+- '#India'
+question: How are you staying cool during this second heatwave in two weeks?
