@@ -1,122 +1,87 @@
-date: 2026-12-07
+date: 2026-12-14
 day: Monday
 news:
-- title: Pemerintahan Anthony Albanese Alami Penurunan Suara Drastis Saat Koalisi Unggul
+- title: Australia Heningkan Cipta Selama Satu Menit Peringati Satu Tahun Serangan Teror Pantai Bondi
   source: PerthNow
-  url: https://www.perthnow.com.au/news/politics/federal-politics/australia-politics-live-updates-anthony-albanese-governments-primary-vote-crashes-as-coalition-jumps-ahead-c-23260814
+  url: https://www.perthnow.com.au/news/australia-to-mark-one-year-since-bondi-beach-antisemitic-terror-attack-with-national-minute-of-silence-c-23293363
   good: false
   trending: false
-  why: ''
-  cat: POLITICS
+  why: Mengenang para korban serangan teror besar nasional.
+  cat: SOCIETY
   visual:
-    type: icon
+    type: number
+    number: '1'
+    label: tahun sejak serangan
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg/1280px-Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: JJ Harrison ( https://www.jjharrison.com.au/ ) · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Australian_House_of_Representatives_-_Parliament_of_Australia.jpg
-    query: Australian Parliament House
-- title: Sebuah Taman Dekat Sydney Diduga Simpan Pohon Makadamia Budidaya Tertua di Dunia
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: map
-    country: Australia
-    place: Sydney
-    lat: -33.8688
-    lon: 151.2093
-    span: 3
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/96/Macadamia_nuts_on_tree.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: MorePix · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Macadamia_nuts_on_tree.JPG
-    query: macadamia tree nuts
-- title: Setahun Setelah Serangan Teror Bondi, Kepala Sekolah Yahudi Sebut Trauma Kembali Muncul
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-07/moriah-college-sydney-on-school-security-after-bondi-shooting/107420450
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sydney_%28AU%29%2C_Bondi_Beach_--_2019_--_2354.jpg/1280px-Sydney_%28AU%29%2C_Bondi_Beach_--_2019_--_2354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2354.jpg
+    query: Bondi Beach Sydney
+- title: Paus Fransiskus Tunjuk Uskup Agung Brown sebagai Utusan Khusus Baru untuk Australia
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3440341/
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 1
-    source: NSW Police
-    hedge: false
-    title_en: Hate crimes against Jewish people
-    labels_en:
-    - '2020'
-    - '2025'
-    - '2026'
-    values:
-    - 40
-    - 841
-    - 287
-    title_id: Kejahatan kebencian terhadap orang Yahudi
-    labels_id:
-    - '2020'
-    - '2025'
-    - '2026'
-    fallback:
-      type: map
-      country: Australia
-      place: Bondi
-      lat: -33.8915
-      lon: 151.2767
-      span: 3
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Coogee_Beach_Sydney_%2820571172008%29.jpg/1280px-Coogee_Beach_Sydney_%2820571172008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lenny K Photography from Sydney, Australia · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Coogee_Beach_Sydney_(20571172008).jpg
-    query: Sydney beach memorial
-  chart_check:
-    result: ok
-    template: bars
-- title: Sebuah Kebocoran Ungkap Menara Kontrol Lalu Lintas Udara Digital di Bandara Western Sydney Miliki Cacat Besar
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-07/western-sydney-airport-digital-tower-plagued-with-faults/107466208
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sydney_%28AU%29%2C_St_Mary%27s_Cathedral_--_2019_--_3107.jpg/1280px-Sydney_%28AU%29%2C_St_Mary%27s_Cathedral_--_2019_--_3107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Sydney_(AU),_St_Mary%27s_Cathedral_--_2019_--_3107.jpg
+    query: St Marys Cathedral Sydney
+- title: Nasabah Commonwealth Bank Terkunci dari Aplikasi di Tengah Gelombang Serangan Siber
+  source: Firstpost
+  url: https://www.firstpost.com/world/australian-commonwealth-bank-customers-locked-out-of-app-amid-wave-of-cyber-incidents-14066218.html
   good: false
   trending: false
-  why: Kegagalan keamanan bandara secara langsung mengancam nyawa para pelancong sehari-hari.
-  cat: TRANSPORT
+  why: Berisiko mengunci orang biasa dari uang mereka.
+  cat: BUSINESS
   visual:
-    type: map
-    country: Australia
-    place: Western Sydney Airport
-    lat: -33.8833
-    lon: 150.7167
-    span: 3
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg/1280px-The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Harrison Keely · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:The_FAA_air_traffic_control_tower_at_Philadelphia_International_Airport.jpg
-    query: air traffic control tower
-  chart_check:
-    result: 'not used: then vs now needs two dates and 1–3 things'
-- title: Seorang Peselancar 22 Tahun Tewas dalam Serangan Hiu di Pantai Narooma Jadi Korban Jiwa Kelima Tahun Ini
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/rest-of-world/22-year-old-surfer-killed-in-shark-attack-at-australias-narooma-beach-fifth-fatal-attack-this-year/articleshow/136504632.cms
+    url: https://live.staticflickr.com/65535/51657352261_c48dd2c8f0_b.jpg
+    credit: PiggyBank Canada · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/194322287@N05/51657352261
+    query: mobile banking app
+- title: Woolworths, Bunnings, NAB, dan Jaksa Agung Diretas dalam Gelombang Besar Serangan Siber
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3437069/
   good: false
-  trending: true
-  why: Meningkatnya serangan hiu meningkatkan risiko bagi siapa pun yang berenang di pantai setempat.
-  cat: SPORT
+  trending: false
+  why: Mengekspos data pribadi jutaan warga biasa Australia.
+  cat: TECH
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Network_cables_in_server_room.jpg/1280px-Network_cables_in_server_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: ProjectManhattan · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Network_cables_in_server_room.jpg
+    query: server room cables
+- title: Remaja Temukan Celah Saat Australia Uji Coba Larangan Media Sosial untuk Keamanan Mereka
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3436569/
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
   visual:
     type: map
     country: Australia
-    place: Narooma
-    lat: -36.2167
-    lon: 150.1333
-    span: 3
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/d/db/Miami_Beach_-_Ocean_Surf_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Curt Teich &amp; Co., Chicago (publisher) · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Surf_Hotel.jpg
-    query: ocean surf beach
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg
+    query: smartphone social media
   chart_check:
-    result: 'not used: 5 isn''t in the article; 4 isn''t in the article'
+    result: 'not used: a before/after chart needs two periods'
