@@ -1,61 +1,49 @@
-date: 2026-12-08
+date: 2026-12-15
 day: Tuesday
 news:
-- title: Australia emprende acciones legales contra inversores en tierras raras vinculados a China
-  source: The Straits Times
-  url: https://www.straitstimes.com/asia/australianz/australia-launches-court-action-against-china-linked-rare-earth-investors
+- title: Jinko ESS amplía su negocio de energía para centros de datos en Australia mediante varios acuerdos nuevos
+  source: pv magazine
+  url: https://www.pv-magazine.com/press-releases/jinko-ess-expands-its-aidc-strategy-in-australia-with-multiple-mous/
   good: false
   trending: false
   why: ''
-  cat: BUSINESS
+  cat: ENERGY
   visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: AFP
-    hedge: false
-    title_en: China-linked investors company share
-    labels_en:
-    - controlled by China-linked investors
-    values:
-    - 17.5
-    title_es: Acciones de empresas de inversores vinculados a China
-    labels_es:
-    - controladas por inversores vinculados a China
-    fallback:
-      type: map
-      country: Australia
-      place: Australia
-      lat: -25.2744
-      lon: 133.7751
-      span: 25
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+- title: Operadores de criptomonedas rusos luchan contra la extradición a Australia por presuntos ciberataques norcoreanos
+  source: The Guardian
+  url: https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime
+  good: false
+  trending: false
+  why: Los ciberdelincuentes internacionales apuntan a la infraestructura local y la riqueza personal.
+  cat: TECH
+  visual:
+    type: map
+    country: Russia
+    place: Rusia
+    lat: 61.524
+    lon: 105.3188
+    span: 25
+    country2: Australia
+    place2: Australia
+    lat2: -25.2744
+    lon2: 133.7751
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rare_earth_minerals_2.jpg/1280px-Rare_earth_minerals_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Brücke-Osteuropa · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rare_earth_minerals_2.jpg
-    query: rare earth minerals
-  chart_check:
-    result: ok
-    template: waffle
-- title: Millones de hogares esperan para ver si los tipos de interés arruinan la Navidad
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/business/rba-interest-rates-live-updates-millions-of-households-wait-for-michele-bullock-to-turn-christmas-grinch--c-23262804
-  good: false
-  trending: false
-  why: Los tipos de interés más altos aumentan directamente las cuotas de las hipotecas de los hogares y los presupuestos para vacaciones.
-  cat: ECONOMY
-  visual:
-    type: icon
-  chart_check:
-    result: 'not used: a range chart needs 2–8 rows'
-- title: Un gran escándalo de cremas solares en Australia plantea serias dudas sobre la seguridad del factor de protección
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+    query: computer server rack
+- title: Nuevos mapas revelan dónde se encuentran las zonas con mayor riesgo de alergia a las garrapatas en Australia
   source: Medical Xpress
-  url: https://medicalxpress.com/news/2026-12-sunscreen-australia-spf-scandal.html
+  url: https://medicalxpress.com/news/2026-12-australia-allergy-hotspots-revealed.html
   good: false
   trending: false
-  why: ''
+  why: Las garrapatas provocan reacciones alérgicas graves en las zonas residenciales afectadas.
   cat: HEALTH
   visual:
     type: map
@@ -65,48 +53,33 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sun_Safety_for_Infants_%287437141042%29.jpg/1280px-Sun_Safety_for_Infants_%287437141042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: FDA graphic by Michael J. Ermarth · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Sun_Safety_for_Infants_(7437141042).jpg
-    query: sunscreen bottle beach
-- title: Detenido un australiano acusado de espiar para China
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4017972-man-arrested-in-australia-accused-of-spying-for-china
+    url: https://live.staticflickr.com/3185/3041742291_5ecfed6187_b.jpg
+    credit: Ryan Wick · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/22410151@N05/3041742291
+    query: paralysis tick insect
+- title: La leyenda de la NRL Corey Parker intervino para disolver una pelea violenta por furia al volante
+  source: 7NEWS Australia
+  url: https://7news.com.au/sport/rugby-league/nrl-legend-corey-parker-steps-in-to-break-up-wild-road-rage-brawl-c-23296524
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-- title: El mercado inmobiliario australiano sufre su peor crisis en cuarenta años
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4014317-australian-housing-market-suffers-its-worst-downturn-in-four-decades
+    type: icon
+- title: Un fichaje de los Broncos es despedindo tras un supuesto insulto homófobo durante una disputa con un vecino
+  source: FOX SPORTS
+  url: https://www.foxsports.com.au/en-AU/news/rugby-league/zane-musgrove-sacked-after-homophobic-slur-brisbane-broncos-news-videos-highlights/x9ir6dky82tf1iehgp60mtqhw
   good: false
   trending: false
   why: ''
-  cat: ECONOMY
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alverstone_Road%2C_suburban_houses_-_geograph.org.uk_-_4753373.jpg/1280px-Alverstone_Road%2C_suburban_houses_-_geograph.org.uk_-_4753373.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: David Smith · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Alverstone_Road,_suburban_houses_-_geograph.org.uk_-_4753373.jpg
-    query: suburban houses street
+    type: icon
   chart_check:
-    result: 'not used: a quoted sentence isn''t in the article'
+    result: 'not used: 0 isn''t in the article; the year 2024 isn''t in the article'
 hashtags:
-- '#TierrasRaras'
-- '#TiposDeInteres'
-- '#ProteccionSolar'
-- '#MercadoInmobiliario'
-question: Deberia el gobierno bloquear a los inversores extranjeros en las empresas de tierras raras?
+- '#JinkoESS'
+- '#CoreyParker'
+- '#CoreCoreaDelNorte'
+- '#NRL'
+question: Crees que las empresas de energia estan haciendo lo suficiente para abastecer los centros de datos en Australia?

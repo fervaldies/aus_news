@@ -1,61 +1,49 @@
-date: 2026-12-08
+date: 2026-12-15
 day: Tuesday
 news:
-- title: Austrália toma medida legal contra investidores de terras raras ligados à China
-  source: The Straits Times
-  url: https://www.straitstimes.com/asia/australianz/australia-launches-court-action-against-china-linked-rare-earth-investors
+- title: Jinko ESS expande negócios de energia para data centers na Austrália com novos acordos
+  source: pv magazine
+  url: https://www.pv-magazine.com/press-releases/jinko-ess-expands-its-aidc-strategy-in-australia-with-multiple-mous/
   good: false
   trending: false
   why: ''
-  cat: BUSINESS
+  cat: ENERGY
   visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: AFP
-    hedge: false
-    title_en: China-linked investors company share
-    labels_en:
-    - controlled by China-linked investors
-    values:
-    - 17.5
-    title_pt: Ações de empresas de investidores ligados à China
-    labels_pt:
-    - controladas por investidores ligados à China
-    fallback:
-      type: map
-      country: Australia
-      place: Austrália
-      lat: -25.2744
-      lon: 133.7751
-      span: 25
+    type: map
+    country: Australia
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+- title: Operadores de criptomoedas russos lutam contra extradição para a Austrália por supostos ataques cibernéticos da Coreia do Norte
+  source: The Guardian
+  url: https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime
+  good: false
+  trending: false
+  why: Cibercriminosos internacionais visam infraestrutura local e riqueza pessoal.
+  cat: TECH
+  visual:
+    type: map
+    country: Russia
+    place: Rússia
+    lat: 61.524
+    lon: 105.3188
+    span: 25
+    country2: Australia
+    place2: Austrália
+    lat2: -25.2744
+    lon2: 133.7751
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rare_earth_minerals_2.jpg/1280px-Rare_earth_minerals_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Brücke-Osteuropa · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rare_earth_minerals_2.jpg
-    query: rare earth minerals
-  chart_check:
-    result: ok
-    template: waffle
-- title: Milhões de famílias esperam para ver se taxas de juros arruinarão o Natal
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/business/rba-interest-rates-live-updates-millions-of-households-wait-for-michele-bullock-to-turn-christmas-grinch--c-23262804
-  good: false
-  trending: false
-  why: Taxas de juro mais altas aumentam diretamente as prestações de hipotecas das famílias e os orçamentos de férias.
-  cat: ECONOMY
-  visual:
-    type: icon
-  chart_check:
-    result: 'not used: a range chart needs 2–8 rows'
-- title: Grande escândalo de protetor solar na Austrália levanta grandes dúvidas sobre segurança de FPU
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+    query: computer server rack
+- title: Novos mapas revelam a localização das áreas de risco da perigosa alergia a carrapatos na Austrália
   source: Medical Xpress
-  url: https://medicalxpress.com/news/2026-12-sunscreen-australia-spf-scandal.html
+  url: https://medicalxpress.com/news/2026-12-australia-allergy-hotspots-revealed.html
   good: false
   trending: false
-  why: ''
+  why: Carrapatos causam reações alérgicas graves em áreas residenciais afetadas.
   cat: HEALTH
   visual:
     type: map
@@ -65,42 +53,27 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sun_Safety_for_Infants_%287437141042%29.jpg/1280px-Sun_Safety_for_Infants_%287437141042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: FDA graphic by Michael J. Ermarth · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Sun_Safety_for_Infants_(7437141042).jpg
-    query: sunscreen bottle beach
-- title: Australiano é preso e acusado de espionar para a China
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4017972-man-arrested-in-australia-accused-of-spying-for-china
+    url: https://live.staticflickr.com/3185/3041742291_5ecfed6187_b.jpg
+    credit: Ryan Wick · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/22410151@N05/3041742291
+    query: paralysis tick insect
+- title: Lenda da NRL Corey Parker intervém para separar briga violenta de trânsito
+  source: 7NEWS Australia
+  url: https://7news.com.au/sport/rugby-league/nrl-legend-corey-parker-steps-in-to-break-up-wild-road-rage-brawl-c-23296524
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-- title: Mercado imobiliário da Austrália sofre sua pior baixa em quarenta anos
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4014317-australian-housing-market-suffers-its-worst-downturn-in-four-decades
+    type: icon
+- title: Recruta dos Broncos é demitido após suposto comentário homofóbico durante discussão com vizinho
+  source: FOX SPORTS
+  url: https://www.foxsports.com.au/en-AU/news/rugby-league/zane-musgrove-sacked-after-homophobic-slur-brisbane-broncos-news-videos-highlights/x9ir6dky82tf1iehgp60mtqhw
   good: false
   trending: false
   why: ''
-  cat: ECONOMY
+  cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alverstone_Road%2C_suburban_houses_-_geograph.org.uk_-_4753373.jpg/1280px-Alverstone_Road%2C_suburban_houses_-_geograph.org.uk_-_4753373.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: David Smith · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Alverstone_Road,_suburban_houses_-_geograph.org.uk_-_4753373.jpg
-    query: suburban houses street
+    type: icon
   chart_check:
-    result: 'not used: a quoted sentence isn''t in the article'
+    result: 'not used: 0 isn''t in the article; the year 2024 isn''t in the article'
