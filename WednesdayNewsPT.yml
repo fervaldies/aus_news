@@ -1,88 +1,58 @@
-date: 2026-12-09
+date: 2026-12-16
 day: Wednesday
 news:
-- title: Acompanhe todos os lances e o placar ao vivo do primeiro dia do primeiro teste entre Austrália e Nova Zelândia em Perth.
-  source: News18
-  url: https://www.news18.com/cricket/australia-vs-new-zealand-1st-test-live-score-day-1-commentary-timeline-aus-nz-2026-perth-liveblog-10458746.html
+- title: O SUV híbrido plug-in de longa distância MG IM8 chega à Austrália em 2027
+  source: 7NEWS Australia
+  url: https://7news.com.au/motoring/2027-mg-im8-large-range-extender-suv-confirmed-for-australia-in-2027-c-23303913
+  good: false
+  trending: false
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Australia
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/65535/48788269086_c36f88f6d1_b.jpg
+    credit: rvandermaar · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/83468718@N06/48788269086
+    query: plug in hybrid SUV
+- title: Melbourne Stars sofre duro golpe com a desclassificação de Marcus Stoinis da Big Bash League
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/sports/cricket/news/big-blow-for-melbourne-stars-marcus-stoinis-ruled-out-of-bbl-2026/27/articleshow/136756700.cms
   good: false
   trending: false
   why: ''
   cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Perth
-    lat: -31.9505
-    lon: 115.8605
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
-    query: cricket stadium pitch
-  chart_check:
-    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
-- title: Australia Post pede desculpas após vazamento de dados abalar confiança de clientes.
-  source: The Canberra Times
-  url: https://www.canberratimes.com.au/story/9405759/trust-breached-australia-post-apologises-for-hack/
-  good: false
-  trending: false
-  why: Vazamentos de dados pessoais expõem os clientes a potenciais roubos de identidade e fraudes.
-  cat: BUSINESS
-  visual:
     type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gilmore_Car_Museum%2C_Hickory_Corners%2C_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG/1280px-Gilmore_Car_Museum%2C_Hickory_Corners%2C_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Kremerbi · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Gilmore_Car_Museum,_Hickory_Corners,_Michigan_USA_-_Model_A_Ford_Postal_Truck.JPG
-    query: postal delivery truck
   chart_check:
-    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
-- title: Contador de Sydney enfrenta acusações de espionagem para a China.
-  source: The Straits Times
-  url: https://www.straitstimes.com/asia/australianz/australia-says-china-spying-allegations-against-sydney-accountant-very-serious
+    result: 'not used: 0 isn''t in the article'
+- title: Dezoito quolls ameaçados de extinção soltos em santuário em Queensland dão à luz 13 filhotes em três meses
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/scientists-release-18-endangered-quolls-into-predator-free-queensland-sanctuary-13-young-emerge-within-three-months-in-push-to-reach-300/articleshow/136695716.cms
   good: false
   trending: false
-  why: ''
-  cat: JUSTICE
+  why: Programas de reprodução bem-sucedidos ajudam a reconstruir populações de animais nativos ameaçados.
+  cat: SCIENCE
   visual:
     type: map
     country: Australia
-    place: Sydney
-    lat: -33.8688
-    lon: 151.2093
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
-    query: courthouse building exterior
-  chart_check:
-    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
-- title: Estado mais populoso da Austrália proíbe óculos inteligentes em escolas públicas.
-  source: The Star
-  url: https://www.thestar.com.my/tech/tech-news/2026/12/09/australia039s-most-populous-state-bans-smart-glasses-in-public-schools
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Australia
-    place: Nova Gales do Sul
-    lat: -31.2532
-    lon: 146.9211
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_04.jpg/1280px-A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Harrison Keely · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:A_classroom_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County,_North_Carolina_04.jpg
-    query: modern school classroom
-  chart_check:
-    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
-- title: Surfista australiano morre após suspeita de ataque de tubarão na costa de Nova Gales do Sul.
-  source: The News International
-  url: https://www.thenews.com.pk/latest/1426668-australian-surfer-killed-in-suspected-shark-attack-in-new-south-wales-coast
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%28Spotted_quoll_in_Darlington%2C_Australia%29_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg/1280px-%28Spotted_quoll_in_Darlington%2C_Australia%29_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Carlquist, Sherwin John, 1930-2021 · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:(Spotted_quoll_in_Darlington,_Australia)_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg
+    query: spotted quoll in nature
+- title: Filhote de coala órfão chamado Sprinkles se recupera após ser resgatado de canteiro de obras enlameado
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms
   good: false
   trending: false
   why: ''
@@ -90,14 +60,35 @@ news:
   visual:
     type: map
     country: Australia
-    place: Costa de Nova Gales do Sul
-    lat: -32.0
-    lon: 152.5
-    span: 6
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sandy_Beach%2C_Molloy_Island%2C_2015_%2801%29.JPG/1280px-Sandy_Beach%2C_Molloy_Island%2C_2015_%2801%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Bahnfrend · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Sandy_Beach,_Molloy_Island,_2015_(01).JPG
-    query: empty sandy beach
+    url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Koala_and_joey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Benjamint444 · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg
+    query: baby koala in tree
   chart_check:
-    result: 'not used: figures not read (Gemini: wrong number of stories | Gemini: wrong number of stories | Claude: wron)'
+    result: 'not used: 0 isn''t in the article'
+- title: Propriedade pastoril histórica de WA, Wooleen Station, é vendida para a Australian Wildlife Conservancy
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-03/awc-buys-wooleen-station-western-australia-pastoral-station/107426180
+  good: false
+  trending: false
+  why: ''
+  cat: CLIMATE
+  visual:
+    type: map
+    country: Australia
+    place: Austrália Ocidental
+    lat: -25.3444
+    lon: 121.6284
+    span: 12
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/e/e6/StateLibQld_1_253737_Homestead_on_a_station_property_in_outback_Queensland%2C_ca._1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Unknown author · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:StateLibQld_1_253737_Homestead_on_a_station_property_in_outback_Queensland,_ca._1925.jpg
+    query: outback cattle station
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
