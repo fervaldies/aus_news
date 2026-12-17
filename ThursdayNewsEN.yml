@@ -1,13 +1,13 @@
-date: 2026-12-10
+date: 2026-12-17
 day: Thursday
 news:
-- title: Australia urges global action against a surge of AI-powered cyberattacks
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/articleshow/136610266.cms
+- title: Three people charged after a massive 413kg cocaine haul was seized off Australia.
+  source: The Star
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/three-charged-after-413kg-cocaine-haul-seized-off-australia
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: JUSTICE
   visual:
     type: map
     country: Australia
@@ -16,55 +16,13 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Carl Lender from Sunrise, USA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
-    query: server rack datacenter
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Government documents reveal Australia fears China tested a doomsday missile in the Pacific
-  source: Malay Mail
-  url: https://www.malaymail.com/news/world/2026/12/10/australia-fears-china-tested-missile-for-weapon-of-mass-destruction-in-the-pacific-govt-documents-reveal/246657
-  good: false
-  trending: false
-  why: ''
-  cat: CONFLICT
-  visual:
-    type: map
-    country: China
-    place: Pacific Ocean
-    lat: -10.0
-    lon: 170.0
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png/1280px-Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: John Fredrick Thomas Jane · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Heresies_of_Sea_Power_-_Asiatic_Warship_in_same_Battle.png
-    query: warship at sea
-- title: Australia demands answers from Pakistan following an attack on the Reko Diq mine
-  source: NewsBytes
-  url: https://www.newsbytesapp.com/news/world/australia-demands-pakistan-transparency-after-reko-diq-mine-attack/tldr
-  good: false
-  trending: false
-  why: ''
-  cat: WORLD
-  visual:
-    type: map
-    country: Pakistan
-    place: Reko Diq
-    lat: 29.2833
-    lon: 62.9167
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Open_pit_mine.jpg/1280px-Open_pit_mine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Irene2005 · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Open_pit_mine.jpg
-    query: open pit mine
-  chart_check:
-    result: 'not used: 9 isn''t in the article; 0 isn''t in the article'
-- title: Treasurer sues Northern Minerals investors tied to China over security risks
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3428749/
+    url: https://live.staticflickr.com/5048/5330435049_ca8c7b2104_b.jpg
+    credit: Dave Hamster · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/14265068@N00/5330435049
+    query: ocean freight container
+- title: Austrian Airlines will be the first European carrier to fly non-stop to Australia.
+  source: Euronews
+  url: https://www.euronews.com/2026/12/16/austrian-airlines-to-become-first-european-carrier-to-fly-non-stop-to-australia
   good: false
   trending: false
   why: ''
@@ -72,24 +30,55 @@ news:
   visual:
     type: map
     country: Australia
-    place: Northern Minerals
-    lat: -16.0
-    lon: 128.0
-    span: 12
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg/1280px-Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Tmy350 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg
-    query: rare earth mine
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Australia defends its under-16 social media ban as TikTok cops its first fine
-  source: 7NEWS Australia
-  url: https://7news.com.au/sunrise/one-year-of-the-social-media-ban-government-defends-expense-as-tiktok-hit-with-first-fine-c-23278173
+    url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Commercial_airplane_in_flight_N73445_FLL_to_DEN_UA1296.jpg
+    credit: CC0 airplane FLL airport · CC0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=112163075
+    query: commercial airplane in flight
+- title: South Australia's first technical college celebrates its very first graduates.
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3432137/
   good: false
   trending: false
   why: ''
   cat: SOCIETY
+  visual:
+    type: map
+    country: Australia
+    place: South Australia
+    lat: -30.0
+    lon: 135.0
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/College_Building_of_Rajshahi_Collegiate_School.jpg/1280px-College_Building_of_Rajshahi_Collegiate_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Nahid.rajbd · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:College_Building_of_Rajshahi_Collegiate_School.jpg
+    query: modern college building
+- title: Health authorities warn Australians against IV wellness drips after several people were hospitalized.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+  good: false
+  trending: false
+  why: Unregulated intravenous treatments can cause severe infections and unexpected hospitalizations.
+  cat: HEALTH
+  visual:
+    type: icon
+  photo:
+    url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMDkyOTk2LWltYWdlLWt3dndkN2UxLmpwZw.jpg
+    credit: Unknown author · CC0 · Rawpixel
+    page: https://www.rawpixel.com/image/5914083/image-public-domain-hand-person
+    query: iv drip bag
+- title: A new roadmap pushes for culturally safe Indigenous birthing care in all Australian hospitals.
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074
+  good: false
+  trending: false
+  why: Improved maternity care directly impacts the safety and health of Indigenous families.
+  cat: HEALTH
   visual:
     type: map
     country: Australia
@@ -98,15 +87,13 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Land Rover MENA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
-    query: smartphone screen app
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
+    url: https://live.staticflickr.com/3244/3059573970_cd5de15056_b.jpg
+    credit: stevecadman · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/98115025@N00/3059573970
+    query: modern hospital interior
 hashtags:
-- '#CyberAttacks'
-- '#RekoDiq'
-- '#NorthernMinerals'
-- '#SocialMediaBan'
-question: Should governments do more to protect businesses from artificial intelligence cyberattacks?
+- '#AustrianAirlines'
+- '#SouthAustralia'
+- '#IndigenousBirthingCare'
+- '#IVWellnessDrips'
+question: What punishment should those involved in major drug smuggling operations face?
