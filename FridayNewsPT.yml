@@ -1,93 +1,73 @@
-date: 2026-12-11
+date: 2026-12-18
 day: Friday
 news:
-- title: Aplicativo de microinvestimento em cripto e ouro Bamboo entra em falência
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/crypto-and-gold-micro-investing-app-bamboo-collapses-into-voluntary-administration-c-23286599
+- title: Austrália lança novo sistema de pontos para trabalhadores estrangeiros qualificados.
+  source: The Financial Express
+  url: https://www.financialexpress.com/immigration/australia-announces-new-skilled-visa-rules-removes-professional-year-points/4413261/
   good: false
   trending: false
-  why: Os usuários correm o risco de perder suas economias quando uma plataforma de microinvestimento entra em colapso.
+  why: Muda a forma como os migrantes se qualificam para vistos de trabalho.
   cat: ECONOMY
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/7480/16158900129_a9ae6518bb_b.jpg
-    credit: QuidoX · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/39341083@N02/16158900129
-    query: gold coins smartphone
-- title: Compras não entregues e contas congeladas mostram como ataque cibernético à Woolworths prejudica australianos vulneráveis
-  source: The Guardian
-  url: https://www.theguardian.com/business/2026/dec/11/woolworths-cyber-attack-impact-elderly-vunerable-australia-hacks
-  good: false
-  trending: false
-  why: Os ataques cibernéticos podem interromper o acesso aos alimentos e congelar as contas bancárias dos clientes.
-  cat: TECH
   visual:
     type: map
     country: Australia
-    place: Austrália
+    place: Australia
     lat: -25.2744
     lon: 133.7751
     span: 25
+- title: Ciberataque deixa prateleiras de supermercados vazias antes do Natal, mas consumidores são instados a não estocar.
+  source: Moneycontrol
+  url: https://www.moneycontrol.com/world/australia-s-supermarket-crisis-cyberattack-leaves-shelves-empty-before-christmas-customers-told-not-to-stockpile-food-article-14106303.html
+  good: false
+  trending: false
+  why: Interrompe o acesso a suprimentos essenciais de alimentos durante os feriados.
+  cat: TECH
+  visual:
+    type: icon
+- title: Cricket Australia admite que campo de Perth ficou abaixo dos padrões reais.
+  source: The Tribune
+  url: https://www.tribuneindia.com/news/sports/perth-pitch-lacked-true-characteristic-cricket-australia-ceo-todd-greenberg-admits-shortcomings/
+  good: false
+  trending: true
+  why: ''
+  cat: SPORT
+  visual:
+    type: map
+    country: Australia
+    place: Perth
+    lat: -31.9505
+    lon: 115.8605
+    span: 3
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/1/13/Big_M_Supermarkets_Grocery_Bag_%26_Gift_Card.JPG
-    credit: Googoo85 · CC BY-SA 3.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=23170779
-    query: supermarket grocery bags
-- title: Um ano após proibição de redes sociais para menores de 16 anos, governo defende medida enquanto TikTok recebe primeira multa
-  source: 7NEWS Australia
-  url: https://7news.com.au/sunrise/one-year-of-the-social-media-ban-government-defends-expense-as-tiktok-hit-with-first-fine-c-23278173
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg/1280px-Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Des Blenkinsopp · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg
+    query: cricket pitch grass
+- title: Querido cão de apoio do Perth Children’s Court morre um ano após se aposentar.
+  source: PerthNow
+  url: https://www.perthnow.com.au/community-news/western-suburbs-weekly/devasting-update-as-beloved-perth-childrens-court-support-dog-unexpectedly-dies-just-a-year-after-retirement-c-23312282
   good: false
   trending: false
   why: ''
   cat: SOCIETY
   visual:
-    type: number
-    number: '16'
-    label: banimento de anos
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg
-    query: smartphone social media
-- title: Caridade de conservação australiana pagou mais de US$ 4 milhões pela antiga fazenda de ovelhas Wooleen para proteger 228 espécies de vida selvagem
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
-  good: false
-  trending: false
-  why: ''
-  cat: CLIMATE
-  visual:
     type: map
     country: Australia
-    place: Wooleen Station
-    lat: -27.15
-    lon: 116.15
-    span: 12
+    place: Perth
+    lat: -31.9505
+    lon: 115.8605
+    span: 3
   photo:
-    url: https://live.staticflickr.com/8739/28315588160_b9a33ae260_b.jpg
-    credit: Queensland State Archives · Public domain · Flickr
-    page: https://www.flickr.com/photos/60455048@N02/28315588160
-    query: arid sheep station
-- title: Batik Air lança voos diários para Melbourne enquanto a Malásia corteja viajantes australianos
-  source: Malay Mail
-  url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
-  good: false
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Golden_Retriever_--_2022_--_5945.jpg/1280px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Golden_Retriever_--_2022_--_5945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Golden_Retriever_--_2022_--_5945.jpg
+    query: golden retriever dog
+- title: Novo avanço em tratamento de água protege populações de peixes vulneráveis contra poluição fria.
+  source: Phys.org
+  url: https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html
+  good: true
   trending: false
   why: ''
-  cat: TRANSPORT
+  cat: GOOD NEWS
   visual:
-    type: map
-    country: Australia
-    place2: Malásia
-    place: Melbourne
-    lat: -37.8136
-    lon: 144.9631
-    lat2: 3.139
-    lon2: 101.6869
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flying_Airplane_in_the_Sky.jpg/1280px-Flying_Airplane_in_the_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: BhuyanBhaskar · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Flying_Airplane_in_the_Sky.jpg
-    query: airplane in flight
+    type: icon
