@@ -1,46 +1,13 @@
-date: 2026-12-12
+date: 2026-12-19
 day: Saturday
 news:
-- title: Police now presume missing South Australian mother Trisha Graf has been murdered.
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/missing-sa-mother-trisha-graf-now-presumed-murdered-police-say-c-23289920
-  good: false
-  trending: false
-  why: Determines public safety and community trust in law enforcement investigations.
-  cat: JUSTICE
-  visual:
-    type: map
-    country: Australia
-    place: South Australia
-    lat: -30.0
-    lon: 135.0
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/NYPD_Crime_Scene_Tape_007.jpg/1280px-NYPD_Crime_Scene_Tape_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Kidfly182 · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_007.jpg
-    query: police tape crime scene
-- title: Australia is drawn with Spain for the Women's World Cup.
-  source: The Straits Times
-  url: https://www.straitstimes.com/sport/football/australias-montemurro-relishing-opportunity-to-face-spain-at-womens-world-cup
+- title: Australia rejects expanding subsidized access to the weight loss drug Wegovy
+  source: The Guardian
+  url: https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected
   good: false
   trending: false
   why: ''
-  cat: SPORT
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg/1280px-Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Haruhi8 · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Championship-Soccer-Stadium-SE-Field-View-2024-08-03.jpg
-    query: soccer stadium pitch
-- title: An Aussie conservation group bought a huge former sheep station to protect 228 wildlife species.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
+  cat: HEALTH
   visual:
     type: map
     country: Australia
@@ -49,46 +16,91 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lorraine_Saltmarsh_-_Bushland_Glow_%28c._1990s%29.png/1280px-Lorraine_Saltmarsh_-_Bushland_Glow_%28c._1990s%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lorraine Saltmarsh · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Lorraine_Saltmarsh_-_Bushland_Glow_(c._1990s).png
-    query: australian bushland landscape
-- title: Saved from a mud hole by a construction site, baby koala Sprinkles is recovering well.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_Love_My_Moms.png/1280px-I_Love_My_Moms.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Silverish Lily · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:I_Love_My_Moms.png
-    query: cute koala eucalyptus
-- title: New cat containment laws to protect local wildlife have passed in Western Australia.
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Iron_Age_Penannular_Brooch_%28FindID_983145%29.jpg/1280px-Iron_Age_Penannular_Brooch_%28FindID_983145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: North Lincolnshire Museum, Martin Foreman, 2019-12 · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Iron_Age_Penannular_Brooch_(FindID_983145).jpg
+    query: weight loss pen
+- title: Woolworths faces pork shortages and brings back Everyday Rewards points
   source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-11-27/wa-cat-laws-designed-to-stop-roaming-pass-state-parliament/107432746
+  url: https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: BUSINESS
   visual:
     type: map
     country: Australia
-    place: Western Australia
-    lat: -27.6728
-    lon: 121.6283
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg/1280px-Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: HamimTalukderSoton · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Domestic_cat_sitting_on_grass_in_Bangladesh_-_March_2026.jpg
-    query: domestic cat outdoors
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Grocery_Store_Aisle%2C_vermont.jpg/1280px-Grocery_Store_Aisle%2C_vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Tessa Bury · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Grocery_Store_Aisle,_vermont.jpg
+    query: supermarket grocery aisle
+- title: Australia's top court rules housing authority failed to consult tenants over tower demolitions
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/residents-challenged-plans-to-demolish-44-public-housing-towers-across-melbourne-australias-highest-court-has-now-found-that-the-housing-authority-breached-its-duty-to-consult-tenants-but-has-not-halted-the-project/articleshow/136643939.cms
+  good: false
+  trending: false
+  why: Tenants have legal rights to be consulted before public housing demolitions.
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: High Court of Australia
+    lat: -35.2931
+    lon: 149.1269
+    span: 12
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
+    credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=42565079
+    query: court building facade
+- title: New South Wales bans smart glasses in schools, becoming the third state to do so
+  source: TNW
+  url: https://thenextweb.com/news/nsw-smart-glasses-ban-public-schools-2027
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Australia
+    place: New South Wales
+    lat: -31.8402
+    lon: 145.6128
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/5681/30582914536_4bcdc673a5_b.jpg
+    credit: freestocks.org · CC0 · Flickr
+    page: https://www.flickr.com/photos/135396164@N05/30582914536
+    query: smart glasses tech
+  chart_check:
+    result: 'not used: 2025 isn''t in the article'
+- title: Inquiry into the Bondi Beach mass shooting submits its final report
+  source: U.S. News & World Report
+  url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
+  good: false
+  trending: false
+  why: Public safety inquiries shape future gun laws and community security measures.
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Bondi Beach
+    lat: -33.8915
+    lon: 151.2767
+    span: 3
+  photo:
+    url: https://live.staticflickr.com/632/23276354942_6e79c0da95_b.jpg
+    credit: gruntzooki · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/37996580417@N01/23276354942
+    query: Bondi Beach Sydney
 hashtags:
-- '#TrishaGraf'
-- '#WomensWorldCup'
-- '#SprinklesTheKoala'
-- '#WesternAustralia'
-question: Should police continue searching for missing persons even when murder is presumed?
+- '#Wegovy'
+- '#Woolworths'
+- '#BondiBeach'
+- '#NewSouthWales'
+question: Should subsidized access to weight loss drugs like Wegovy be expanded in Australia?
