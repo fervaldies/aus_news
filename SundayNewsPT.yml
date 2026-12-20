@@ -1,13 +1,13 @@
-date: 2026-12-13
+date: 2026-12-20
 day: Sunday
 news:
-- title: Austrália enfrenta sua segunda onda de calor em apenas duas semanas.
-  source: The Canberra Times
-  url: https://www.canberratimes.com.au/story/9408145/australia-swelters-through-second-heatwave-in-two-weeks/
+- title: Joe e Lauren têm empregos esperando na Austrália, mas atrasos no visto os deixam presos no limbo.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
   good: false
   trending: false
-  why: ''
-  cat: WEATHER
+  why: Atrasos de visto podem atrapalhar planos de carreira e vidas de solicitantes no exterior.
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
@@ -16,13 +16,13 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dry_and_parched_earth_in_the_badlands_of_South_Dakota%2C_8b27697a.jpg/1280px-Dry_and_parched_earth_in_the_badlands_of_South_Dakota%2C_8b27697a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Arthur Rothstein · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Dry_and_parched_earth_in_the_badlands_of_South_Dakota,_8b27697a.jpg
-    query: parched dry earth
-- title: Austrália e Nova Zelândia disputam o quinto dia do primeiro teste em Perth.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002
+    url: https://live.staticflickr.com/26/101443399_d3db6c6f3c_b.jpg
+    credit: hjl · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/92605333@N00/101443399
+    query: passport stamp
+- title: Travis Head marca século recordista em Adelaide para manter a Austrália lutando contra a Nova Zelândia.
+  source: India Today
+  url: https://www.indiatoday.in/sports/cricket/story/travis-head-adelaide-century-australia-new-zealand-second-test-3064868-2026-12-19
   good: false
   trending: false
   why: ''
@@ -30,56 +30,68 @@ news:
   visual:
     type: map
     country: Australia
-    place: Perth
-    lat: -31.9505
-    lon: 115.8605
+    place: Adelaide Oval
+    lat: -34.9155
+    lon: 138.5961
     span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg/1280px-Floodlight_on_the_cricket_pitch%2C_Headingley_Stadium_%2821st_August_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Floodlight_on_the_cricket_pitch,_Headingley_Stadium_(21st_August_2020).jpg
-    query: cricket pitch stadium
-- title: O CEO da AFL, Andrew Dillon, compartilha seu plano de longo prazo para expandir o futebol australiano na Índia.
-  source: Free Press Journal
-  url: https://www.freepressjournal.in/sports/fpj-exclusive-afl-ceo-andrew-dillon-reveals-long-term-plan-to-grow-australian-rules-football-in-india-recalls-interaction-with-pm-modi
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/1280px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Marie-Lan Nguyen · CC BY 2.5 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg
-    query: cricket bat ball
-- title: O ícone do Hall da Fama do Automobilismo Australiano Neville Begg morre aos 95 anos.
-  source: 7NEWS Australia
-  url: https://7news.com.au/sport/horse-racing/australian-racing-hall-of-fame-icon-neville-begg-dies-aged-95-c-23234828
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
-  visual:
-    type: number
-    number: '95'
-    label: anos de idade
-  photo:
-    url: https://live.staticflickr.com/4194/34531753451_14559081d3_b.jpg
-    credit: Carine06 · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/43555660@N00/34531753451
-    query: racehorse trophy cup
-- title: Grupo de conservação compra enorme fazenda de ovelhas para proteger mais de 200 espécies de vida selvagem.
+    url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Headingley_Cricket_Stadium.jpg
+    credit: JohnSeb · CC BY-SA 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=10566393
+    query: cricket stadium
+  chart_check:
+    result: 'not used: 119 isn''t in the article; 140 isn''t in the article'
+- title: Grupo de conservação compra enorme fazenda de ovelhas para proteger 228 espécies de vida selvagem, incluindo cinco animais ameaçados.
   source: Times of India
   url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
   good: false
   trending: false
-  why: Protege espécies e habitats ameaçados de extinção contra a degradação comercial da terra.
+  why: A conservação de terras protege espécies ameaçadas e preserva ecossistemas naturais.
   cat: CLIMATE
+  visual:
+    type: number
+    number: '228'
+    label: espécies selvagens
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BradleyReserveMosman.jpg/1280px-BradleyReserveMosman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Poyt448, Peter Woodard · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:BradleyReserveMosman.jpg
+    query: australian bushland
+- title: Batik Air lança voos diários para Melbourne enquanto a Malásia corteja viajantes australianos.
+  source: Malay Mail
+  url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
+  good: false
+  trending: false
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Australia
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 3
+    country2: Malaysia
+    place2: Kuala Lumpur
+    lat2: 3.139
+    lon2: 101.6869
+    span2: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flying_Airplane_in_the_Sky.jpg/1280px-Flying_Airplane_in_the_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: BhuyanBhaskar · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Flying_Airplane_in_the_Sky.jpg
+    query: airplane in flight
+- title: Peter V'landys confirma que a NRL ocupará duas vagas no conselho do Wests Tigers após um ano de lutas internas.
+  source: 7NEWS Australia
+  url: https://7news.com.au/sport/rugby-league/peter-llandys-confirms-nrl-set-to-take-two-spots-on-wests-tigers-board-after-12-months-of-in-fighting-c-23318438
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
   visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg/1280px-Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Megaurab09 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Vast_Green_Grasslands_Of_Shuklaphanta_National_Park.jpg
-    query: vast grassland landscape
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg/1280px-Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Hullian111 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg
+    query: rugby league trophy
