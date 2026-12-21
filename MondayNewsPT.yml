@@ -1,87 +1,62 @@
-date: 2026-12-14
+date: 2026-12-21
 day: Monday
 news:
-- title: Austrália faz um minuto de silêncio para marcar um ano do atentado terrorista em Bondi Beach
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/australia-to-mark-one-year-since-bondi-beach-antisemitic-terror-attack-with-national-minute-of-silence-c-23293363
+- title: Departamento de segurança nacional da Austrália é alvo de ciberataque em meio a ameaças crescentes
+  source: The News International
+  url: https://www.thenews.com.pk/latest/1428424-cyberattack-targets-australias-national-security-department-amid-mounting-attacks
   good: false
   trending: false
-  why: Lembra as vítimas de um grande ataque terrorista nacional.
-  cat: SOCIETY
+  why: Os dados pessoais dos cidadãos e os serviços governamentais enfrentam maiores riscos cibernéticos.
+  cat: TECH
+  visual:
+    type: map
+    country: Australia
+    place: Canberra
+    lat: -35.2809
+    lon: 149.13
+    span: 25
+- title: Grupos de pós-graduação chamam cortes de US$ 800 milhões do Labour em financiamento de pesquisa de autoflagelação econômica
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
+  good: false
+  trending: false
+  why: Os cortes no financiamento da pesquisa universitária ameaçam empregos futuros e inovação tecnológica.
+  cat: ECONOMY
+  visual:
+    type: icon
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: Estrela da NRL Reece Walsh envolvida em suposto incidente em posto de gasolina
+  source: The New Zealand Herald
+  url: https://www.nzherald.co.nz/sport/rugby-league/nrl/nrl-reece-walsh-involved-in-alleged-petrol-station-incident/YRZE2OSUOVAUXCXBFKWERLFX5A/
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+- title: Instituição de caridade de conservação compra enorme fazenda de ovelhas de 129 mil hectares para proteger centenas de espécies de animais selvagens nativos
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+  good: false
+  trending: false
+  why: ''
+  cat: CLIMATE
   visual:
     type: number
-    number: '1'
-    label: ano desde o ataque
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sydney_%28AU%29%2C_Bondi_Beach_--_2019_--_2354.jpg/1280px-Sydney_%28AU%29%2C_Bondi_Beach_--_2019_--_2354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2354.jpg
-    query: Bondi Beach Sydney
-- title: Papa Francisco nomeia o arcebispo Brown como o novo enviado papal na Austrália
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3440341/
+    number: '129000'
+    label: hectares protegidos
+- title: Batik Air lança voos diários para Melbourne para atrair mais viajantes australianos
+  source: Malay Mail
+  url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: TRANSPORT
   visual:
     type: map
     country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sydney_%28AU%29%2C_St_Mary%27s_Cathedral_--_2019_--_3107.jpg/1280px-Sydney_%28AU%29%2C_St_Mary%27s_Cathedral_--_2019_--_3107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Sydney_(AU),_St_Mary%27s_Cathedral_--_2019_--_3107.jpg
-    query: St Marys Cathedral Sydney
-- title: Clientes do Commonwealth Bank ficam sem acesso ao aplicativo em meio a onda de ataques cibernéticos
-  source: Firstpost
-  url: https://www.firstpost.com/world/australian-commonwealth-bank-customers-locked-out-of-app-amid-wave-of-cyber-incidents-14066218.html
-  good: false
-  trending: false
-  why: Corre o risco de bloquear o acesso das pessoas comuns ao seu dinheiro.
-  cat: BUSINESS
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/65535/51657352261_c48dd2c8f0_b.jpg
-    credit: PiggyBank Canada · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/194322287@N05/51657352261
-    query: mobile banking app
-- title: Woolworths, Bunnings, NAB e o Ministério da Justiça sofrem ataques em onda massiva de crimes cibernéticos
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3437069/
-  good: false
-  trending: false
-  why: Expõe dados pessoais de milhões de australianos comuns.
-  cat: TECH
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Network_cables_in_server_room.jpg/1280px-Network_cables_in_server_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: ProjectManhattan · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Network_cables_in_server_room.jpg
-    query: server room cables
-- title: Adolescentes encontram alternativas enquanto a Austrália testa se a proibição de redes sociais realmente protege os jovens
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3436569/
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg
-    query: smartphone social media
-  chart_check:
-    result: 'not used: a before/after chart needs two periods'
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 12
