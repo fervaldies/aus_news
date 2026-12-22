@@ -1,13 +1,13 @@
-date: 2026-12-15
+date: 2026-12-22
 day: Tuesday
 news:
-- title: Jinko ESS expande negócios de energia para data centers na Austrália com novos acordos
-  source: pv magazine
-  url: https://www.pv-magazine.com/press-releases/jinko-ess-expands-its-aidc-strategy-in-australia-with-multiple-mous/
+- title: Austrália enfrenta riscos extremos de incêndios florestais durante sua terceira onda de calor no verão
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires
   good: false
   trending: false
-  why: ''
-  cat: ENERGY
+  why: O calor extremo aumenta as ameaças de incêndios florestais para casas e comunidades locais.
+  cat: WEATHER
   visual:
     type: map
     country: Australia
@@ -15,65 +15,86 @@ news:
     lat: -25.2744
     lon: 133.7751
     span: 25
-- title: Operadores de criptomoedas russos lutam contra extradição para a Austrália por supostos ataques cibernéticos da Coreia do Norte
-  source: The Guardian
-  url: https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime
+  photo:
+    url: https://live.staticflickr.com/3325/3260139430_c6b3e2bcd2_b.jpg
+    credit: 'In Memoriam: PhillipC · CC BY 2.0 · Flickr'
+    page: https://www.flickr.com/photos/42033648@N00/3260139430
+    query: bushfire smoke trees
+  chart_check:
+    result: 'not used: bars need 2–8 values (got 0)'
+- title: Austrália perde Mitchell Starc para o Test de Boxing Day enquanto velocistas correm para se recuperar
+  source: NewsX
+  url: https://www.newsx.com/sports/australia-hit-by-mitchell-starc-injury-blow-ahead-of-boxing-day-test-pat-cummins-and-josh-hazlewood-also-race-against-time-300449/
   good: false
   trending: false
-  why: Cibercriminosos internacionais visam infraestrutura local e riqueza pessoal.
-  cat: TECH
+  why: ''
+  cat: SPORT
   visual:
     type: map
-    country: Russia
-    place: Rússia
-    lat: 61.524
-    lon: 105.3188
-    span: 25
-    country2: Australia
-    place2: Austrália
-    lat2: -25.2744
-    lon2: 133.7751
+    country: Australia
+    place: Melbourne Cricket Ground
+    lat: -37.8199
+    lon: 144.9834
+    span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
-    query: computer server rack
-- title: Novos mapas revelam a localização das áreas de risco da perigosa alergia a carrapatos na Austrália
+    url: https://live.staticflickr.com/7380/16333115187_e56dd59309_b.jpg
+    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/40837632@N05/16333115187
+    query: cricket pitch stadium
+- title: Cânceres de intestino e pâncreas aumentam mais cedo em sul-australianos
   source: Medical Xpress
-  url: https://medicalxpress.com/news/2026-12-australia-allergy-hotspots-revealed.html
+  url: https://medicalxpress.com/news/2026-12-early-onset-bowel-pancreatic-cancers.html
   good: false
   trending: false
-  why: Carrapatos causam reações alérgicas graves em áreas residenciais afetadas.
+  why: ''
   cat: HEALTH
   visual:
     type: map
     country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    place: Austrália do Sul
+    lat: -30.0
+    lon: 135.0
+    span: 12
   photo:
-    url: https://live.staticflickr.com/3185/3041742291_5ecfed6187_b.jpg
-    credit: Ryan Wick · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/22410151@N05/3041742291
-    query: paralysis tick insect
-- title: Lenda da NRL Corey Parker intervém para separar briga violenta de trânsito
-  source: 7NEWS Australia
-  url: https://7news.com.au/sport/rugby-league/nrl-legend-corey-parker-steps-in-to-break-up-wild-road-rage-brawl-c-23296524
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai%2C_India.jpg/1280px-Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Goleisureintl · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai,_India.jpg
+    query: modern medical laboratory
+- title: Estrela da NRL Reece Walsh envolvido em confusão em posto de combustível em Gold Coast
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/australia/nrl-star-reece-walsh-involved-in-physical-incident-at-a-service-station-on-the-gold-coast-c-23323114
   good: false
   trending: false
   why: ''
   cat: SPORT
   visual:
-    type: icon
-- title: Recruta dos Broncos é demitido após suposto comentário homofóbico durante discussão com vizinho
-  source: FOX SPORTS
-  url: https://www.foxsports.com.au/en-AU/news/rugby-league/zane-musgrove-sacked-after-homophobic-slur-brisbane-broncos-news-videos-highlights/x9ir6dky82tf1iehgp60mtqhw
+    type: map
+    country: Australia
+    place: Gold Coast
+    lat: -28.0167
+    lon: 153.4
+    span: 3
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Service_station_forecourt_in_Ballyholme_Road_-_geograph.org.uk_-_5330983.jpg
+    credit: Eric Jones · CC BY-SA 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=136484459
+    query: service station forecourt
+- title: Inquérito sobre o tiroteio em massa na praia de Bondi entrega seu relatório final
+  source: U.S. News & World Report
+  url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
   trending: false
   why: ''
-  cat: SPORT
+  cat: JUSTICE
   visual:
-    type: icon
-  chart_check:
-    result: 'not used: 0 isn''t in the article; the year 2024 isn''t in the article'
+    type: map
+    country: Australia
+    place: Praia de Bondi
+    lat: -33.8915
+    lon: 151.2767
+    span: 3
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
+    credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=42565079
+    query: court building facade
