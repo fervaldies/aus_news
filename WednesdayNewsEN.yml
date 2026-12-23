@@ -1,13 +1,13 @@
-date: 2026-12-16
+date: 2026-12-23
 day: Wednesday
 news:
-- title: The long-range MG IM8 plug-in hybrid SUV is coming to Australia in 2027
-  source: 7NEWS Australia
-  url: https://7news.com.au/motoring/2027-mg-im8-large-range-extender-suv-confirmed-for-australia-in-2027-c-23303913
+- title: Australia's housing slump keeps eating away at resale profits
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716
   good: false
   trending: false
-  why: ''
-  cat: TRANSPORT
+  why: Homeowners are making far less money when selling their properties.
+  cat: ECONOMY
   visual:
     type: map
     country: Australia
@@ -16,85 +16,135 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://live.staticflickr.com/65535/48788269086_c36f88f6d1_b.jpg
-    credit: rvandermaar · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/83468718@N06/48788269086
-    query: plug in hybrid SUV
-- title: Melbourne Stars suffer a major blow as Marcus Stoinis is ruled out of the Big Bash League
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/sports/cricket/news/big-blow-for-melbourne-stars-marcus-stoinis-ruled-out-of-bbl-2026/27/articleshow/136756700.cms
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Modern_residential_house_with_gardens_in_Mo_i_Rana.jpg
+    credit: Teigen fotoatelier · CC BY-SA 4.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=158523297
+    query: modern residential houses
+  chart:
+    type: chart
+    chart: bars
+    unit: '%'
+    prefix: ''
+    decimals: 1
+    source: Cotality
+    hedge: false
+    title_en: Proportion of properties selling at a loss
+    labels_en:
+    - March
+    - June
+    - September
+    values:
+    - 3.8
+    - 4.6
+    - 5.4
+  chart_check:
+    result: ok
+    template: bars
+- title: Criminal gangs, not foreign governments, are driving Australia's cyberattack wave
+  source: NPR
+  url: https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/4107/5168943814_9bc3778a2e_b.jpg
+    credit: Jordanhill School D&T Dept · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/42042252@N02/5168943814
+    query: digital server rack
+- title: A cyberattack costs Australian Woolworths an estimated R12 billion in lost sales
+  source: News24
+  url: https://www.news24.com/business/tech/estimated-r12bn-of-sales-lost-by-australian-woolworths-due-to-hack-20261222/
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/6169/6186540531_463ab3dfc8_b.jpg
+    credit: Yuya Tamai · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/76758469@N00/6186540531
+    query: supermarket grocery aisles
+  chart_check:
+    result: 'not used: 0.55 isn''t in the article'
+- title: The inquiry into the Bondi Beach mass shooting delivers its final report
+  source: U.S. News & World Report
+  url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Bondi Beach
+    lat: -33.8915
+    lon: 151.2767
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
+    query: courthouse building exterior
+- title: Melbourne Renegades opener Jake Fraser-McGurk smashes the fastest century ever by an Australian in the Big Bash League
+  source: PerthNow
+  url: https://www.perthnow.com.au/sport/cricket/big-bash-league/big-bash-league-melbourne-renegades-opener-jake-fraser-mcgurk-hits-fastest-ever-century-c-23332665
   good: false
   trending: false
   why: ''
   cat: SPORT
   visual:
     type: icon
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Eighteen endangered quolls released in a Queensland sanctuary have welcomed 13 babies in three months
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/scientists-release-18-endangered-quolls-into-predator-free-queensland-sanctuary-13-young-emerge-within-three-months-in-push-to-reach-300/articleshow/136695716.cms
-  good: false
-  trending: false
-  why: Successful breeding programs help rebuild threatened native animal populations.
-  cat: SCIENCE
-  visual:
-    type: map
-    country: Australia
-    place: Queensland
-    lat: -20.9176
-    lon: 142.7028
-    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%28Spotted_quoll_in_Darlington%2C_Australia%29_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg/1280px-%28Spotted_quoll_in_Darlington%2C_Australia%29_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Carlquist, Sherwin John, 1930-2021 · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:(Spotted_quoll_in_Darlington,_Australia)_-_DPLA_-_bf787298f7e994541ae03fdd690b98db.jpg
-    query: spotted quoll in nature
-- title: An orphaned baby koala named Sprinkles is recovering after being rescued from a muddy construction site
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/science/wildlife/a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-mother-in-a-mud-filled-hole-at-an-australian-construction-site-after-treatment-for-pneumonia-she-is-now-recovering-with-an-experienced-wildlife-carer/articleshow/136644817.cms
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Australia
-    place: Queensland
-    lat: -20.9176
-    lon: 142.7028
-    span: 12
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Koala_and_joey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Benjamint444 · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg
-    query: baby koala in tree
+    url: https://live.staticflickr.com/5263/5756503034_173786d0d8_b.jpg
+    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/40837632@N05/5756503034
+    query: cricket bat stadium
+  chart:
+    type: chart
+    chart: ladder
+    unit: balls
+    prefix: ''
+    decimals: 0
+    source: Big Bash League
+    hedge: false
+    title_en: Fastest BBL centuries by balls faced
+    so_what_en: Fastest century ever by an Australian
+    labels_en:
+    - Jake Fraser-McGurk
+    - Craig Simmons
+    - Mitchell Owen
+    - Glenn Maxwell
+    - Josh Brown
+    - Steven Smith
+    values:
+    - 32
+    - 39
+    - 39
+    - 41
+    - 41
+    - 41
+    highlight: 0
+    ascending: true
   chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Historic WA pastoral property Wooleen Station sold to the Australian Wildlife Conservancy
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-03/awc-buys-wooleen-station-western-australia-pastoral-station/107426180
-  good: false
-  trending: false
-  why: ''
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Australia
-    place: Western Australia
-    lat: -25.3444
-    lon: 121.6284
-    span: 12
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/e/e6/StateLibQld_1_253737_Homestead_on_a_station_property_in_outback_Queensland%2C_ca._1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Unknown author · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:StateLibQld_1_253737_Homestead_on_a_station_property_in_outback_Queensland,_ca._1925.jpg
-    query: outback cattle station
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
+    result: ok
+    template: ladder
 hashtags:
-- '#MGIM8'
-- '#MarcusStoinis'
-- '#WooleenStation'
-- '#SprinklesTheKoala'
-question: Would you consider buying a plug-in hybrid SUV like the new MG IM8?
+- '#BondiBeach'
+- '#Woolworths'
+- '#JakeFraserMcGurk'
+- '#BigBashLeague'
+question: How should homeowners protect their resale profits during a housing market slump?
