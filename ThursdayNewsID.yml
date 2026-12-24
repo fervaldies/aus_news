@@ -1,93 +1,95 @@
-date: 2026-12-17
+date: 2026-12-24
 day: Thursday
 news:
-- title: Tiga orang didakwa setelah penyitaan kokain masif seberat 413 kg di lepas pantai Australia.
-  source: The Star
-  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/three-charged-after-413kg-cocaine-haul-seized-off-australia
+- title: Peretas Curi Data Nasabah Fidelity Saat Australia Tutup Portal Online
+  source: TNW
+  url: https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths
   good: false
   trending: false
   why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.274398
+    lon: 133.775136
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+    query: computer server racks
+  chart_check:
+    result: 'not used: then vs now needs two dates and 1–3 things'
+- title: Petenis Australia Akira Santillan Dijatuhi Larangan Bermain Tujuh Tahun Akibat Doping
+  source: Times Now
+  url: https://www.timesnownews.com/sports/tennis/who-is-akira-santillan-the-australian-tennis-hope-handed-seven-year-doping-ban-article-156717138
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+  photo:
+    url: https://live.staticflickr.com/46/184712100_675f5df33d_b.jpg
+    credit: rickydiver78 · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/67345655@N00/184712100
+    query: tennis racquet on court
+- title: Pria Ini Jajal Seluncuran Air Balap Matras Terpanjang di Australia yang Segera Dibuka di Victoria
+  source: 7NEWS Australia
+  url: https://7news.com.au/lifestyle/this-man-tested-australias-longest-mat-racing-waterslide-set-to-open-boxing-day-in-victoria-c-23330288
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: map
+    country: Australia
+    place: Victoria
+    lat: -37.4713
+    lon: 144.7852
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Abandoned_water_slide_in_Arkansas_%282014%29.jpg/1280px-Abandoned_water_slide_in_Arkansas_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: kenzie campbell from springfield, mo · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Abandoned_water_slide_in_Arkansas_(2014).jpg
+    query: water slide park
+- title: Brookfield Jual Arc Infrastructure ke Australia Barat Senilai $2 Miliar
+  source: The Globe and Mail
+  url: https://www.theglobeandmail.com/business/article-brookfield-to-sell-arc-infrastructure-to-western-australia-for-us2/
+  good: false
+  trending: false
+  why: Pengadaan publik atas aset infrastruktur berdampak pada anggaran negara dan layanan transportasi.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Australia
+    place: Australia Barat
+    lat: -27.6728
+    lon: 121.6283
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/4019/4458690367_4f5b01153d_b.jpg
+    credit: Generic Brand Productions · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/48564837@N05/4458690367
+    query: freight train tracks
+- title: Inkuiri Penembakan Massal Bondi Beach Serahkan Laporan Akhir
+  source: U.S. News & World Report
+  url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
+  good: false
+  trending: false
+  why: Penyelidikan keselamatan publik membentuk undang-undang yang melindungi masyarakat dari serangan kekerasan.
   cat: JUSTICE
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    place: Bondi Beach
+    lat: -33.8915
+    lon: 151.2767
+    span: 3
   photo:
-    url: https://live.staticflickr.com/5048/5330435049_ca8c7b2104_b.jpg
-    credit: Dave Hamster · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/14265068@N00/5330435049
-    query: ocean freight container
-- title: Austrian Airlines akan menjadi maskapai Eropa pertama yang terbang non-stop ke Australia.
-  source: Euronews
-  url: https://www.euronews.com/2026/12/16/austrian-airlines-to-become-first-european-carrier-to-fly-non-stop-to-australia
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Commercial_airplane_in_flight_N73445_FLL_to_DEN_UA1296.jpg
-    credit: CC0 airplane FLL airport · CC0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=112163075
-    query: commercial airplane in flight
-- title: Kolese teknik pertama Australia Selatan rayakan lulusan perdana mereka.
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3432137/
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Australia
-    place: Australia Selatan
-    lat: -30.0
-    lon: 135.0
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/College_Building_of_Rajshahi_Collegiate_School.jpg/1280px-College_Building_of_Rajshahi_Collegiate_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Nahid.rajbd · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:College_Building_of_Rajshahi_Collegiate_School.jpg
-    query: modern college building
-- title: Otoritas kesehatan peringatkan warga Australia terkait infus kesehatan setelah beberapa orang dirawat di rumah sakit.
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
-  good: false
-  trending: false
-  why: Pengobatan intravenosa yang tidak diatur dapat menyebabkan infeksi parah dan rawat inap yang tidak terduga.
-  cat: HEALTH
-  visual:
-    type: icon
-  photo:
-    url: https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMDkyOTk2LWltYWdlLWt3dndkN2UxLmpwZw.jpg
-    credit: Unknown author · CC0 · Rawpixel
-    page: https://www.rawpixel.com/image/5914083/image-public-domain-hand-person
-    query: iv drip bag
-- title: Peta jalan baru dorong perawatan persalinan adat yang aman secara budaya di semua rumah sakit Australia.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074
-  good: false
-  trending: false
-  why: Peningkatan layanan kesehatan ibu secara langsung berdampak pada keselamatan dan kesehatan keluarga adat.
-  cat: HEALTH
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/3244/3059573970_cd5de15056_b.jpg
-    credit: stevecadman · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/98115025@N00/3059573970
-    query: modern hospital interior
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Aerial_view_of_the_coastline_at_Red_Beach%2C_Graciosa_Island%2C_Azores%2C_Portugal_%28PPL1-Corrected%29_julesvernex2.jpg/1280px-Aerial_view_of_the_coastline_at_Red_Beach%2C_Graciosa_Island%2C_Azores%2C_Portugal_%28PPL1-Corrected%29_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_at_Red_Beach,_Graciosa_Island,_Azores,_Portugal_(PPL1-Corrected)_julesvernex2.jpg
+    query: beach coastline aerial
