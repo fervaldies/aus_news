@@ -1,79 +1,94 @@
-date: 2026-12-18
+date: 2026-12-25
 day: Friday
 news:
-- title: Australia implementa un nuevo sistema de puntos para trabajadores extranjeros cualificados.
-  source: The Financial Express
-  url: https://www.financialexpress.com/immigration/australia-announces-new-skilled-visa-rules-removes-professional-year-points/4413261/
+- title: Matt Renshaw se pierde el test de el Boxing Day y Sam Konstas entra en la convocatoria de Australia.
+  source: Hindustan Times
+  url: https://www.hindustantimes.com/cricket/australias-injury-crisis-deepens-as-matt-renshaw-ruled-out-of-boxing-day-test-sam-konstas-drafted-into-squad-101798113633939.html
   good: false
   trending: false
-  why: Cambia la forma en que los migrantes califican para las visas de trabajo.
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-- title: Un ciberataque deja las estanterías de los supermercados vacías antes de Navidad, pero se insta a los compradores a no hacer acopio.
-  source: Moneycontrol
-  url: https://www.moneycontrol.com/world/australia-s-supermarket-crisis-cyberattack-leaves-shelves-empty-before-christmas-customers-told-not-to-stockpile-food-article-14106303.html
-  good: false
-  trending: false
-  why: Interrumpe el acceso a suministros de alimentos esenciales durante los días festivos.
-  cat: TECH
-  visual:
-    type: icon
-- title: Cricket Australia admite que el terreno de juego de Perth no cumplió con los estándares adecuados.
-  source: The Tribune
-  url: https://www.tribuneindia.com/news/sports/perth-pitch-lacked-true-characteristic-cricket-australia-ceo-todd-greenberg-admits-shortcomings/
-  good: false
-  trending: true
   why: ''
   cat: SPORT
   visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/1280px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Marie-Lan Nguyen · CC BY 2.5 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg
+    query: cricket bat and ball
+- title: Un grupo conservacionista compra la estación de Wooleen por 4 millones de dólares para proteger sus 228 especies de fauna.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+  good: false
+  trending: false
+  why: Protege las tierras pastoriles frágiles y las especies nativas de las presiones de la agricultura comercial.
+  cat: CLIMATE
+  visual:
     type: map
     country: Australia
-    place: Perth
-    lat: -31.9505
-    lon: 115.8605
-    span: 3
+    place: Wooleen Station
+    lat: -27.17
+    lon: 116.14
+    span: 6
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg/1280px-Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Des Blenkinsopp · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Yellow_Grass_on_the_Cricket_Pitch_-_geograph.org.uk_-_5360816.jpg
-    query: cricket pitch grass
-- title: Un querido perro de apoyo del Tribunal de Menores de Perth ha fallecido un año después de jubilarse.
-  source: PerthNow
-  url: https://www.perthnow.com.au/community-news/western-suburbs-weekly/devasting-update-as-beloved-perth-childrens-court-support-dog-unexpectedly-dies-just-a-year-after-retirement-c-23312282
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lascar_Australian_outback_%284563128400%29.jpg/1280px-Lascar_Australian_outback_%284563128400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jorge Láscar from Australia · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Lascar_Australian_outback_(4563128400).jpg
+    query: arid Australian outback
+- title: Un australiano acusado de entrenar a pilotos militares chinos ha sido extraditado a EE. UU.
+  source: SBS Australia
+  url: https://www.sbs.com.au/news/article/former-fighter-pilot-daniel-duggan-accused-of-training-chinese-pilots-extradited/g3naw1gwi
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: JUSTICE
   visual:
     type: map
-    country: Australia
-    place: Perth
-    lat: -31.9505
-    lon: 115.8605
-    span: 3
+    country: United States of America
+    place: Estados Unidos
+    lat: 38.89
+    lon: -77.03
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Golden_Retriever_--_2022_--_5945.jpg/1280px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Golden_Retriever_--_2022_--_5945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Golden_Retriever_--_2022_--_5945.jpg
-    query: golden retriever dog
-- title: Un nuevo avance en el tratamiento del agua protege a las poblaciones de peces vulnerables de la contaminación por frío.
-  source: Phys.org
-  url: https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html
-  good: true
+    url: https://live.staticflickr.com/3205/3931963863_c55b1e2078_b.jpg
+    credit: Ken Lund · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/75683070@N00/3931963863
+    query: courthouse building exterior
+- title: Las Fuerzas de Defensa de Australia gastan 1,3 millones de dólares al mes en medicamentos para adelgazar.
+  source: PerthNow
+  url: https://www.perthnow.com.au/news/australian-defence-force-spends-13m-a-month-on-weight-loss-drugs-c-23312777
+  good: false
   trending: false
   why: ''
-  cat: GOOD NEWS
+  cat: HEALTH
   visual:
     type: icon
+  photo:
+    url: https://live.staticflickr.com/6186/6127242068_23c80ef94f_b.jpg
+    credit: Images_of_Money · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/59937401@N07/6127242068
+    query: pharmaceutical medication bottles
+- title: Australia se enfrenta a llamamientos para detener la exportación de armas a los EAU por el temor a que se utilicen en Sudán.
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190
+  good: false
+  trending: false
+  why: Las exportaciones de armas locales corren el riesgo de alimentar conflictos extranjeros y causar bajas civiles.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: United Arab Emirates
+    place: Emiratos Árabes Unidos
+    lat: 23.42
+    lon: 53.84
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/3509/3313870718_430daf9731_b.jpg
+    credit: wirralwater · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/35626429@N08/3313870718
+    query: shipping port cargo containers
 hashtags:
-- '#InmigracionCalificada'
-- '#CricketAustralia'
-- '#TribunalInfantilDePerth'
-- '#ContaminacionDelAgua'
-question: Crees que el nuevo sistema de puntos atraera a los trabajadores cualificados adecuados a Australia?
+- '#MattRenshaw'
+- '#SamKonstas'
+- '#WooleenStation'
+- '#FuerzaDeDefensaAustraliana'
+question: ¿Cómo se desempeñará Sam Konstas en el equipo de Australia para el Boxing Day Test?
