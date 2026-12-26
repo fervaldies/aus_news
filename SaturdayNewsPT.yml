@@ -1,66 +1,9 @@
-date: 2026-12-19
+date: 2026-12-26
 day: Saturday
 news:
-- title: Austrália rejeita ampliar acesso subsidiado ao remédio para emagrecer Wegovy
+- title: Da proibição de redes sociais a ciberataques de IA, Austrália enfrenta futuro tecnológico turbulento
   source: The Guardian
-  url: https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected
-  good: false
-  trending: false
-  why: ''
-  cat: HEALTH
-  visual:
-    type: map
-    country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Iron_Age_Penannular_Brooch_%28FindID_983145%29.jpg/1280px-Iron_Age_Penannular_Brooch_%28FindID_983145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: North Lincolnshire Museum, Martin Foreman, 2019-12 · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Iron_Age_Penannular_Brooch_(FindID_983145).jpg
-    query: weight loss pen
-- title: Woolworths enfrenta falta de carne suína e traz de volta os pontos do Everyday Rewards
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Australia
-    place: Austrália
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Grocery_Store_Aisle%2C_vermont.jpg/1280px-Grocery_Store_Aisle%2C_vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Tessa Bury · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Grocery_Store_Aisle,_vermont.jpg
-    query: supermarket grocery aisle
-- title: Maior corte da Austrália decide que autoridade habitacional falhou em consultar inquilinos sobre demolições de torres
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/residents-challenged-plans-to-demolish-44-public-housing-towers-across-melbourne-australias-highest-court-has-now-found-that-the-housing-authority-breached-its-duty-to-consult-tenants-but-has-not-halted-the-project/articleshow/136643939.cms
-  good: false
-  trending: false
-  why: Os inquilinos têm direitos legais de serem consultados antes de demolições de habitações públicas.
-  cat: JUSTICE
-  visual:
-    type: map
-    country: Australia
-    place: Alta Corte da Austrália
-    lat: -35.2931
-    lon: 149.1269
-    span: 12
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
-    credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=42565079
-    query: court building facade
-- title: Nova Gales do Sul proíbe óculos inteligentes em escolas e se torna o terceiro estado a fazer isso
-  source: TNW
-  url: https://thenextweb.com/news/nsw-smart-glasses-ban-public-schools-2027
+  url: https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil
   good: false
   trending: false
   why: ''
@@ -68,33 +11,124 @@ news:
   visual:
     type: map
     country: Australia
-    place: Nova Gales do Sul
-    lat: -31.8402
-    lon: 145.6128
-    span: 12
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://live.staticflickr.com/5681/30582914536_4bcdc673a5_b.jpg
-    credit: freestocks.org · CC0 · Flickr
-    page: https://www.flickr.com/photos/135396164@N05/30582914536
-    query: smart glasses tech
+    url: https://live.staticflickr.com/1704/26655728191_2043e1e6fc_b.jpg
+    credit: Open Grid Scheduler / Grid Engine · CC0 · Flickr
+    page: https://www.flickr.com/photos/29155878@N03/26655728191
+    query: computer servers
+  chart:
+    type: chart
+    chart: slope
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Australian Signals Directorate
+    hedge: false
+    title_en: Cyber incidents reported to ASD
+    so_what_en: Up more than 70%
+    periods:
+    - '2025'
+    - '2026'
+    series:
+    - label_en: Cyber incidents reported to ASD
+      from: 639
+      to: 1089
+      label_pt: Incidentes cibernéticos reportados ao ASD
+    highlight: 0
+    title_pt: Incidentes cibernéticos reportados ao ASD
+    so_what_pt: Mais de 70% de aumento
   chart_check:
-    result: 'not used: 2025 isn''t in the article'
-- title: Investigação sobre o massacre de Bondi Beach entrega seu relatório final
-  source: U.S. News & World Report
-  url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
+    result: ok
+    template: slope
+- title: Austrália precisa de salto de 58 por cento na construção civil para atingir meta de 2029
+  source: Dispatch Times
+  url: https://dispatchtimes.com/australia-housing-target-albanese-2029/
   good: false
   trending: false
-  why: Inquéritos de segurança pública moldam futuras leis de armas e medidas de segurança comunitária.
-  cat: JUSTICE
+  why: ''
+  cat: ECONOMY
   visual:
     type: map
     country: Australia
-    place: Bondi Beach
-    lat: -33.8915
-    lon: 151.2767
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dalian_China_Construction-site-01.jpg/1280px-Dalian_China_Construction-site-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Dalian_China_Construction-site-01.jpg
+    query: residential construction site
+  chart_check:
+    result: 'not used: the headline says 58% but the chart doesn''t'
+- title: Sydney enfrenta Natal mais frio em quase 20 anos com tempestades atingindo a costa leste
+  source: Times Now
+  url: https://www.timesnownews.com/world/australia/australia-weather-sydney-records-coldest-christmas-in-nearly-20-years-as-storms-batter-east-coast-article-156725366
+  good: false
+  trending: false
+  why: ''
+  cat: WEATHER
+  visual:
+    type: map
+    country: Australia
+    place: Sydney
+    lat: -33.8688
+    lon: 151.2093
     span: 3
   photo:
-    url: https://live.staticflickr.com/632/23276354942_6e79c0da95_b.jpg
-    credit: gruntzooki · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/37996580417@N01/23276354942
-    query: Bondi Beach Sydney
+    url: https://live.staticflickr.com/50/114538159_cb64552e0d_b.jpg
+    credit: jimmyharris · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/50216172@N00/114538159
+    query: Sydney Opera House
+- title: Empresa de investimentos Praemium alerta que nomes e dados de contas de clientes podem ter sido expostos em vazamento
+  source: Firstpost
+  url: https://www.firstpost.com/tech/praemium-data-breach-australian-wealth-firm-warns-customer-names-account-details-may-be-exposed-14068837.html
+  good: false
+  trending: false
+  why: Vazamentos de dados financeiros pessoais ameaçam as economias individuais e a segurança de identidade.
+  cat: BUSINESS
+  visual:
+    type: icon
+- title: Disparidade nos custos de seguro preocupa australianos com forte alta de prêmios na década
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation
+  good: false
+  trending: false
+  why: O aumento dos prêmios de seguro encarece diretamente o custo de vida das famílias.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Australia
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  chart:
+    type: chart
+    chart: bars
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: Guardian Australia
+    hedge: false
+    title_en: Cost increases over period
+    labels_en:
+    - Insurance premiums
+    - Homebuilding costs
+    - Overall inflation
+    values:
+    - 46
+    - 36
+    - 23
+    title_pt: Aumentos de custos no período
+    labels_pt:
+    - Prêmios de seguro
+    - Custos de construção residencial
+    - Inflação geral
+  chart_check:
+    result: ok
+    template: bars
