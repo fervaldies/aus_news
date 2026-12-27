@@ -1,13 +1,27 @@
-date: 2026-12-20
+date: 2026-12-27
 day: Sunday
 news:
-- title: Joe dan Lauren Punya Pekerjaan Menunggu di Australia, tetapi Penundaan Visa Membuat Mereka Terkatung-katung.
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration
+- title: Mitchell Starc sampaikan kabar cedera hamstring jelang Test Sydney kontra Selandia Baru.
+  source: India TV News
+  url: https://www.indiatvnews.com/sports/cricket/mitchell-starc-issues-update-on-his-hamstring-injury-ahead-of-sydney-test-against-new-zealand-2026-12-26-1062932
   good: false
   trending: false
-  why: Keterlambatan visa dapat mengganggu rencana karier dan kehidupan pemohon di luar negeri.
-  cat: SOCIETY
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Loughton_Cricket_Club_cricket_pitch_covers_at_Loughton%2C_Essex%2C_England_01.jpg/1280px-Loughton_Cricket_Club_cricket_pitch_covers_at_Loughton%2C_Essex%2C_England_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Acabashi · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Loughton_Cricket_Club_cricket_pitch_covers_at_Loughton,_Essex,_England_01.jpg
+    query: cricket pitch
+- title: Lembaga konservasi Australia beli stasiun domba raksasa untuk lindungi 228 spesies satwa liar.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+  good: false
+  trending: false
+  why: ''
+  cat: CLIMATE
   visual:
     type: map
     country: Australia
@@ -16,48 +30,11 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://live.staticflickr.com/26/101443399_d3db6c6f3c_b.jpg
-    credit: hjl · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/92605333@N00/101443399
-    query: passport stamp
-- title: Travis Head Cetak Abad Rekor di Adelaide untuk Jaga Perjuangan Australia Lawan Selandia Baru.
-  source: India Today
-  url: https://www.indiatoday.in/sports/cricket/story/travis-head-adelaide-century-australia-new-zealand-second-test-3064868-2026-12-19
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
-  visual:
-    type: map
-    country: Australia
-    place: Adelaide Oval
-    lat: -34.9155
-    lon: 138.5961
-    span: 3
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Headingley_Cricket_Stadium.jpg
-    credit: JohnSeb · CC BY-SA 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=10566393
-    query: cricket stadium
-  chart_check:
-    result: 'not used: 119 isn''t in the article; 140 isn''t in the article'
-- title: Kelompok Konservasi Beli Stasiun Domba Besar untuk Lindungi 228 Spesies Satwa Liar, Termasuk Lima Hewan Terancam Punah.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
-  good: false
-  trending: false
-  why: Konservasi tanah melindungi spesies terancam punah dan melestarikan ekosistem alami.
-  cat: CLIMATE
-  visual:
-    type: number
-    number: '228'
-    label: spesies satwa liar
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BradleyReserveMosman.jpg/1280px-BradleyReserveMosman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Poyt448, Peter Woodard · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:BradleyReserveMosman.jpg
-    query: australian bushland
-- title: Batik Air Luncurkan Penerbangan Harian ke Melbourne saat Malaysia Gaet Pelancong Australia.
+    url: https://live.staticflickr.com/4804/46314818732_57fa7414fd_b.jpg
+    credit: Astro_Alex · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/72482589@N07/46314818732
+    query: Australian outback landscape
+- title: Batik Air buka penerbangan harian Melbourne untuk tarik lebih banyak pelancong Australia.
   source: Malay Mail
   url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
   good: false
@@ -71,27 +48,41 @@ news:
     lat: -37.8136
     lon: 144.9631
     span: 3
-    country2: Malaysia
-    place2: Kuala Lumpur
-    lat2: 3.139
-    lon2: 101.6869
-    span2: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flying_Airplane_in_the_Sky.jpg/1280px-Flying_Airplane_in_the_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: BhuyanBhaskar · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Flying_Airplane_in_the_Sky.jpg
-    query: airplane in flight
-- title: Peter V'landys Konfirmasi NRL Akan Ambil Dua Kursi di Dewan Direksi Wests Tigers Setelah Setahun Konflik Internal.
+    url: https://live.staticflickr.com/65535/51758959213_8c40908b7a_b.jpg
+    credit: CapeHatterasNPS · Public domain · Flickr
+    page: https://www.flickr.com/photos/106602675@N05/51758959213
+    query: airplane on runway
+- title: Seorang pemuda tewas setelah dilaporkan terjatuh dari kendaraan yang sedang berjalan di Adelaide.
   source: 7NEWS Australia
-  url: https://7news.com.au/sport/rugby-league/peter-llandys-confirms-nrl-set-to-take-two-spots-on-wests-tigers-board-after-12-months-of-in-fighting-c-23318438
+  url: https://7news.com.au/news/car-accidents/young-man-killed-in-alleged-fall-from-moving-vehicle-in-adelaide-c-23341658
   good: false
   trending: false
   why: ''
-  cat: SPORT
+  cat: JUSTICE
   visual:
-    type: icon
+    type: map
+    country: Australia
+    place: Adelaide
+    lat: -34.9285
+    lon: 138.6007
+    span: 3
+- title: Kepolisian Australia Selatan selidiki kematian dalam tahanan di Adelaide barat.
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854
+  good: false
+  trending: false
+  why: Kematian dalam tahanan memerlukan pengawasan publik dan pertanggungjawaban.
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Australia
+    place: Adelaide
+    lat: -34.9285
+    lon: 138.6007
+    span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg/1280px-Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Hullian111 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Hull_KR_Treble_Trophy_Tour_Nov25_League_Leaders%27_Shield.jpg
-    query: rugby league trophy
+    url: https://upload.wikimedia.org/wikipedia/commons/2/27/James_Street_Police_Station_building_on_the_Western_side_of_the_M.G.Road_Secunderabad.jpg
+    credit: captainbrahmin · CC BY-SA 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=4243180
+    query: police station building
