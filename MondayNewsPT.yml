@@ -1,62 +1,126 @@
-date: 2026-12-21
+date: 2026-12-28
 day: Monday
 news:
-- title: Departamento de segurança nacional da Austrália é alvo de ciberataque em meio a ameaças crescentes
+- title: O jogador de futebol de dezoito anos Boyden George morreu após um acidente de carro na Austrália Ocidental.
   source: The News International
-  url: https://www.thenews.com.pk/latest/1428424-cyberattack-targets-australias-national-security-department-amid-mounting-attacks
-  good: false
-  trending: false
-  why: Os dados pessoais dos cidadãos e os serviços governamentais enfrentam maiores riscos cibernéticos.
-  cat: TECH
-  visual:
-    type: map
-    country: Australia
-    place: Canberra
-    lat: -35.2809
-    lon: 149.13
-    span: 25
-- title: Grupos de pós-graduação chamam cortes de US$ 800 milhões do Labour em financiamento de pesquisa de autoflagelação econômica
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends
-  good: false
-  trending: false
-  why: Os cortes no financiamento da pesquisa universitária ameaçam empregos futuros e inovação tecnológica.
-  cat: ECONOMY
-  visual:
-    type: icon
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Estrela da NRL Reece Walsh envolvida em suposto incidente em posto de gasolina
-  source: The New Zealand Herald
-  url: https://www.nzherald.co.nz/sport/rugby-league/nrl/nrl-reece-walsh-involved-in-alleged-petrol-station-incident/YRZE2OSUOVAUXCXBFKWERLFX5A/
+  url: https://www.thenews.com.pk/latest/1429310-promising-young-footballer-boyden-george-18-dies-after-car-crash-in-wa
   good: false
   trending: false
   why: ''
   cat: SPORT
   visual:
-    type: icon
-- title: Instituição de caridade de conservação compra enorme fazenda de ovelhas de 129 mil hectares para proteger centenas de espécies de animais selvagens nativos
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
+    type: map
+    country: Australia
+    place: Austrália Ocidental
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+- title: Relatório de órgão fiscalizador revela graves infrações de conformidade por parte de Tabcorp e Telstra.
+  source: iTWire
+  url: https://itwire.com/it-industry-news/telecoms-and-nbn/acma-report-details-major-tabcorp-and-telstra-compliance-breaches
   good: false
   trending: false
   why: ''
-  cat: CLIMATE
+  cat: BUSINESS
   visual:
-    type: number
-    number: '129000'
-    label: hectares protegidos
-- title: Batik Air lança voos diários para Melbourne para atrair mais viajantes australianos
-  source: Malay Mail
-  url: https://www.malaymail.com/news/malaysia/2026/12/03/gday-melbourne-batik-air-launches-daily-flights-as-malaysia-courts-australian-travellers/245728
+    type: icon
+  chart:
+    type: chart
+    chart: bars
+    unit: $
+    prefix: $
+    decimals: 0
+    source: ACMA
+    hedge: false
+    title_en: Penalties for telecommunications compliance breaches
+    labels_en:
+    - Tabcorp
+    - Telstra
+    - Amaysim
+    values:
+    - 2700000
+    - 277200
+    - 138600
+    title_pt: Multas por infrações de conformidade em telecomunicações
+    labels_pt:
+    - Tabcorp
+    - Telstra
+    - Amaysim
+    unit_pt: $
+  chart_check:
+    result: ok
+    template: bars
+- title: Voo da Jetstar pousa a 460 milhas da rota após perder toque de recolher em aeroporto por segundos.
+  source: New York Post
+  url: https://nypost.com/2026/12/27/world-news/jetstar-flight-forced-to-land-460-miles-from-destination-after-missing-airport-curfew-by-less-than-a-minute/
   good: false
   trending: false
   why: ''
   cat: TRANSPORT
   visual:
+    type: icon
+  photo:
+    url: https://live.staticflickr.com/731/21251106460_928b355895_b.jpg
+    credit: MaggiCraft · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/101433012@N07/21251106460
+    query: commercial airplane
+- title: Policial australiano morre em serviço durante perseguição no Boxing Day.
+  source: Daily Express
+  url: https://www.express.co.uk/news/world/2277243/cop-dies-duty-during-boxing-day-pursuit-police-confirm
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
     type: map
     country: Australia
-    place: Melbourne
-    lat: -37.8136
-    lon: 144.9631
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/8027/6957209494_69f23c08e6_b.jpg
+    credit: 28704869 · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/78170556@N08/6957209494
+    query: police car
+- title: Vazamento de dados da Queensland Health afeta 30 mil pessoas com disparada de 70% em ataques cibernéticos.
+  source: The Guardian
+  url: https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns
+  good: false
+  trending: false
+  why: Vazamentos de dados pessoais expõem indivíduos a riscos de roubo de identidade e fraude.
+  cat: HEALTH
+  visual:
+    type: map
+    country: Australia
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
     span: 12
+  photo:
+    url: https://live.staticflickr.com/7041/6897555663_19b50ff60b_b.jpg
+    credit: ell brown · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/39415781@N06/6897555663
+    query: hospital building
+  chart:
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Queensland Health
+    hedge: false
+    title_en: Queensland Health data breach affected counts
+    labels_en:
+    - Individuals
+    - Businesses
+    values:
+    - 28965
+    - 6841
+    title_pt: Contagem de afetados pela violação de dados da Queensland Health
+    labels_pt:
+    - Indivíduos
+    - Empresas
+  chart_check:
+    result: ok
+    template: bars
