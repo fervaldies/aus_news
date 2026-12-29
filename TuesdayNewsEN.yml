@@ -1,90 +1,26 @@
-date: 2026-12-22
+date: 2026-12-29
 day: Tuesday
 news:
-- title: Australia faces extreme bushfire risks during its third summer heatwave
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires
-  good: false
-  trending: false
-  why: Extreme heat increases bushfire threats to homes and local communities.
-  cat: WEATHER
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/3325/3260139430_c6b3e2bcd2_b.jpg
-    credit: 'In Memoriam: PhillipC · CC BY 2.0 · Flickr'
-    page: https://www.flickr.com/photos/42033648@N00/3260139430
-    query: bushfire smoke trees
-  chart_check:
-    result: 'not used: bars need 2–8 values (got 0)'
-- title: Australia loses Mitchell Starc for the Boxing Day Test as pace bowlers race to recover
+- title: Is Steve Smith retiring? Australia star's future is in doubt ahead of the India tour.
   source: NewsX
-  url: https://www.newsx.com/sports/australia-hit-by-mitchell-starc-injury-blow-ahead-of-boxing-day-test-pat-cummins-and-josh-hazlewood-also-race-against-time-300449/
+  url: https://www.newsx.com/sports/steve-smith-retirement-bombshell-before-india-tour-australia-stars-future-in-doubt-after-new-zealand-tests-301409/
   good: false
-  trending: false
+  trending: true
   why: ''
   cat: SPORT
   visual:
-    type: map
-    country: Australia
-    place: Melbourne Cricket Ground
-    lat: -37.8199
-    lon: 144.9834
-    span: 3
+    type: icon
   photo:
-    url: https://live.staticflickr.com/7380/16333115187_e56dd59309_b.jpg
-    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/40837632@N05/16333115187
-    query: cricket pitch stadium
-- title: Bowel and pancreas cancers are rising earlier in South Australians
-  source: Medical Xpress
-  url: https://medicalxpress.com/news/2026-12-early-onset-bowel-pancreatic-cancers.html
-  good: false
-  trending: false
-  why: ''
-  cat: HEALTH
-  visual:
-    type: map
-    country: Australia
-    place: South Australia
-    lat: -30.0
-    lon: 135.0
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai%2C_India.jpg/1280px-Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Goleisureintl · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Clinical_Pathology_Blood_Testing_Laboratory_in_Navi_Mumbai,_India.jpg
-    query: modern medical laboratory
-- title: NRL star Reece Walsh involved in a Gold Coast service station altercation
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/australia/nrl-star-reece-walsh-involved-in-physical-incident-at-a-service-station-on-the-gold-coast-c-23323114
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
-  visual:
-    type: map
-    country: Australia
-    place: Gold Coast
-    lat: -28.0167
-    lon: 153.4
-    span: 3
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Service_station_forecourt_in_Ballyholme_Road_-_geograph.org.uk_-_5330983.jpg
-    credit: Eric Jones · CC BY-SA 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=136484459
-    query: service station forecourt
-- title: The inquiry into the Bondi Beach mass shooting delivers its final report
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/1280px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Marie-Lan Nguyen · CC BY 2.5 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg
+    query: cricket bat and ball
+- title: The Australian inquiry into the Bondi Beach mass shooting delivers its final report.
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
   trending: false
-  why: ''
+  why: Public safety recommendations may prevent future mass casualty events.
   cat: JUSTICE
   visual:
     type: map
@@ -94,13 +30,65 @@ news:
     lon: 151.2767
     span: 3
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
-    credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=42565079
-    query: court building facade
+    url: https://live.staticflickr.com/632/23276354942_6e79c0da95_b.jpg
+    credit: gruntzooki · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/37996580417@N01/23276354942
+    query: Bondi Beach Sydney
+- title: The UK Navy investigates Australian comedians who claimed they planted a tracker on an aircraft carrier.
+  source: Euronews
+  url: https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr
+  good: false
+  trending: false
+  why: ''
+  cat: DEFENCE
+  visual:
+    type: map
+    country: United Kingdom
+    place: Royal Navy carrier
+    lat: 50.8198
+    lon: -1.088
+    span: 3
+  photo:
+    url: https://live.staticflickr.com/947/27375669067_c623b9a80d_b.jpg
+    credit: rhk111 · CC0 · Flickr
+    page: https://www.flickr.com/photos/145103522@N04/27375669067
+    query: aircraft carrier sea
+- title: A former Marine accused of training Chinese military pilots has been extradited to the US.
+  source: ABC17News.com
+  url: https://abc17news.com/news/national-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: United States of America
+    place: United States
+    lat: 37.0902
+    lon: -95.7129
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: 颐园居 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg
+    query: court building exterior
+- title: Former Australian PM Kevin Rudd warns that deterrence is the key to preventing a war over Taiwan.
+  source: Firstpost
+  url: https://www.firstpost.com/world/deterrence-is-the-key-former-australian-pm-kevin-rudd-on-taiwan-china-and-the-threat-of-war-14067213.html
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: map
+    country: Taiwan
+    place: Taiwan
+    lat: 23.6978
+    lon: 120.9605
+    span: 12
 hashtags:
-- '#MitchellStarc'
-- '#ReeceWalsh'
+- '#SteveSmith'
 - '#BondiBeach'
-- '#SouthAustralia'
-question: How will Australia cope with the extreme bushfire risks during this third heatwave?
+- '#KevinRudd'
+- '#UKNavy'
+question: Do you think Steve Smith should retire before the upcoming India tour?
