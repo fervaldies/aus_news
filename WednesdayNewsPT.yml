@@ -2,24 +2,24 @@ date: 2026-12-23
 day: Wednesday
 news:
 - title: Crise imobiliária na Austrália continua corroendo lucros de revenda
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716
+  source: OilPrice
+  url: https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html
   good: false
   trending: false
-  why: Os proprietários estão a ganhar muito menos dinheiro ao vender as suas propriedades.
-  cat: ECONOMY
+  why: Calor extremo e ventos fortes podem causar quedas de energia inesperadas em residências.
+  cat: ENERGY
   visual:
     type: map
     country: Australia
-    place: Australia
+    place: Austrália
     lat: -25.2744
     lon: 133.7751
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Modern_residential_house_with_gardens_in_Mo_i_Rana.jpg
-    credit: Teigen fotoatelier · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=158523297
-    query: modern residential houses
+    url: https://live.staticflickr.com/215/488399852_77e197091f_b.jpg
+    credit: St_A_Sh · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/51655688@N00/488399852
+    query: electrical power lines
   chart:
     type: chart
     chart: bars
@@ -43,53 +43,31 @@ news:
     - Junho
     - Setembro
   chart_check:
-    result: ok
-    template: bars
+    result: 'not used: 46.5 isn''t in the article; 45.8 isn''t in the article; 44.7 isn''t in the article'
 - title: Gangues criminosas, e não governos estrangeiros, impulsionam onda de ataques cibernéticos na Austrália
-  source: NPR
-  url: https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+  source: The Star
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/swan-reach-fire-burns-1000ha-as-parts-of-south-australia-hit-465-deg-c
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: CLIMATE
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    place: Austrália do Sul
+    lat: -34.9285
+    lon: 138.6007
+    span: 12
   photo:
-    url: https://live.staticflickr.com/4107/5168943814_9bc3778a2e_b.jpg
-    credit: Jordanhill School D&T Dept · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/42042252@N02/5168943814
-    query: digital server rack
+    url: https://live.staticflickr.com/4065/4374679067_237700d442_b.jpg
+    credit: _Nathan_W_ · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/7184658@N06/4374679067
+    query: bushfire smoke flames
 - title: Ataque cibernético custa à Woolworths da Austrália cerca de R$ 12 bilhões em vendas perdidas
-  source: News24
-  url: https://www.news24.com/business/tech/estimated-r12bn-of-sales-lost-by-australian-woolworths-due-to-hack-20261222/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/6169/6186540531_463ab3dfc8_b.jpg
-    credit: Yuya Tamai · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/76758469@N00/6186540531
-    query: supermarket grocery aisles
-  chart_check:
-    result: 'not used: 0.55 isn''t in the article'
-- title: Inquérito sobre o massacre de Bondi Beach entrega seu relatório final
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
-  trending: false
+  trending: true
   why: ''
   cat: JUSTICE
   visual:
@@ -100,24 +78,45 @@ news:
     lon: 151.2767
     span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
-    query: courthouse building exterior
-- title: Abridor do Melbourne Renegades Jake Fraser-McGurk marca o século mais rápido da história por um australiano na Big Bash League
-  source: PerthNow
-  url: https://www.perthnow.com.au/sport/cricket/big-bash-league/big-bash-league-melbourne-renegades-opener-jake-fraser-mcgurk-hits-fastest-ever-century-c-23332665
+    url: https://live.staticflickr.com/65535/50134216852_723f54c615_b.jpg
+    credit: France1978 · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/51764518@N02/50134216852
+    query: court house building
+  chart_check:
+    result: 'not used: 0.55 isn''t in the article'
+- title: Inquérito sobre o massacre de Bondi Beach entrega seu relatório final
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/australian-mother-accused-of-murder-complicity-and-witchcraft-during-facebook-livestream-claims-spread-across-her-community-affected-her-family-and-mental-health-leading-to-a-395400-court-battle/articleshow/136751768.cms
   good: false
   trending: false
   why: ''
-  cat: SPORT
+  cat: TECH
   visual:
     type: icon
   photo:
-    url: https://live.staticflickr.com/5263/5756503034_173786d0d8_b.jpg
-    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/40837632@N05/5756503034
-    query: cricket bat stadium
+    url: https://live.staticflickr.com/7238/7223045392_5c9eb9f9d7_b.jpg
+    credit: dullhunk · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/14829735@N00/7223045392
+    query: smartphone social media
+- title: Abridor do Melbourne Renegades Jake Fraser-McGurk marca o século mais rápido da história por um australiano na Big Bash League
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+  good: false
+  trending: false
+  why: ''
+  cat: HEALTH
+  visual:
+    type: map
+    country: Australia
+    place: Austrália
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/3694/9250811463_5eeb72f820_b.jpg
+    credit: Instant Vantage · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/44312356@N04/9250811463
+    query: hospital medical drip
   chart:
     type: chart
     chart: ladder

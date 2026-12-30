@@ -1,13 +1,13 @@
-date: 2026-12-23
+date: 2026-12-30
 day: Wednesday
 news:
-- title: La caída de la vivienda en Australia sigue mermando los beneficios de reventa
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716
+- title: Australia se prepara para cortes de luz ante la llegada de calor extremo y fuertes vientos.
+  source: OilPrice
+  url: https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html
   good: false
   trending: false
-  why: Los propietarios ganan mucho menos dinero al vender sus propiedades.
-  cat: ECONOMY
+  why: El calor extremo y los vientos fuertes pueden causar cortes de luz inesperados en los hogares.
+  cat: ENERGY
   visual:
     type: map
     country: Australia
@@ -16,80 +16,36 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Modern_residential_house_with_gardens_in_Mo_i_Rana.jpg
-    credit: Teigen fotoatelier · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=158523297
-    query: modern residential houses
-  chart:
-    type: chart
-    chart: bars
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: Cotality
-    hedge: false
-    title_en: Proportion of properties selling at a loss
-    labels_en:
-    - March
-    - June
-    - September
-    values:
-    - 3.8
-    - 4.6
-    - 5.4
-    title_es: Proporción de propiedades vendidas con pérdidas
-    labels_es:
-    - Marzo
-    - Junio
-    - Septiembre
+    url: https://live.staticflickr.com/215/488399852_77e197091f_b.jpg
+    credit: St_A_Sh · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/51655688@N00/488399852
+    query: electrical power lines
   chart_check:
-    result: ok
-    template: bars
-- title: Bandas criminales, y no gobiernos extranjeros, impulsan la ola de ciberataques en Australia
-  source: NPR
-  url: https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+    result: 'not used: 46.5 isn''t in the article; 45.8 isn''t in the article; 44.7 isn''t in the article'
+- title: El incendio de Swan Reach arrasa 1.000 hectáreas mientras las temperaturas alcanzan los 46,5 °C en Australia Meridional.
+  source: The Star
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/swan-reach-fire-burns-1000ha-as-parts-of-south-australia-hit-465-deg-c
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: CLIMATE
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    place: Australia Meridional
+    lat: -34.9285
+    lon: 138.6007
+    span: 12
   photo:
-    url: https://live.staticflickr.com/4107/5168943814_9bc3778a2e_b.jpg
-    credit: Jordanhill School D&T Dept · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/42042252@N02/5168943814
-    query: digital server rack
-- title: Un ciberataque cuesta a la cadena australiana Woolworths unos 12.000 millones de rands en ventas perdidas
-  source: News24
-  url: https://www.news24.com/business/tech/estimated-r12bn-of-sales-lost-by-australian-woolworths-due-to-hack-20261222/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/6169/6186540531_463ab3dfc8_b.jpg
-    credit: Yuya Tamai · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/76758469@N00/6186540531
-    query: supermarket grocery aisles
-  chart_check:
-    result: 'not used: 0.55 isn''t in the article'
-- title: La investigación sobre el tiroteo masivo de Bondi Beach publica su informe final
+    url: https://live.staticflickr.com/4065/4374679067_237700d442_b.jpg
+    credit: _Nathan_W_ · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/7184658@N06/4374679067
+    query: bushfire smoke flames
+- title: Se presenta oficialmente el informe final de la investigación sobre el tiroteo masivo en Bondi Beach.
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
-  trending: false
+  trending: true
   why: ''
   cat: JUSTICE
   visual:
@@ -100,66 +56,46 @@ news:
     lon: 151.2767
     span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
-    query: courthouse building exterior
-- title: El bateador de los Melbourne Renegades Jake Fraser-McGurk logra el siglo más rápido de la historia para un australiano en la Big Bash League
-  source: PerthNow
-  url: https://www.perthnow.com.au/sport/cricket/big-bash-league/big-bash-league-melbourne-renegades-opener-jake-fraser-mcgurk-hits-fastest-ever-century-c-23332665
+    url: https://live.staticflickr.com/65535/50134216852_723f54c615_b.jpg
+    credit: France1978 · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/51764518@N02/50134216852
+    query: court house building
+- title: Una madre australiana se enfrenta a una batalla judicial de 395.400 dólares tras difundirse en Facebook falsas acusaciones de brujería y asesinato.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/australian-mother-accused-of-murder-complicity-and-witchcraft-during-facebook-livestream-claims-spread-across-her-community-affected-her-family-and-mental-health-leading-to-a-395400-court-battle/articleshow/136751768.cms
   good: false
   trending: false
   why: ''
-  cat: SPORT
+  cat: TECH
   visual:
     type: icon
   photo:
-    url: https://live.staticflickr.com/5263/5756503034_173786d0d8_b.jpg
-    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/40837632@N05/5756503034
-    query: cricket bat stadium
-  chart:
-    type: chart
-    chart: ladder
-    unit: balls
-    prefix: ''
-    decimals: 0
-    source: Big Bash League
-    hedge: false
-    title_en: Fastest BBL centuries by balls faced
-    so_what_en: Fastest century ever by an Australian
-    labels_en:
-    - Jake Fraser-McGurk
-    - Craig Simmons
-    - Mitchell Owen
-    - Glenn Maxwell
-    - Josh Brown
-    - Steven Smith
-    values:
-    - 32
-    - 39
-    - 39
-    - 41
-    - 41
-    - 41
-    highlight: 0
-    ascending: true
-    title_es: Los siglos más rápidos de la BBL por bolas enfrentadas
-    labels_es:
-    - Jake Fraser-McGurk
-    - Craig Simmons
-    - Mitchell Owen
-    - Glenn Maxwell
-    - Josh Brown
-    - Steven Smith
-    unit_es: bolas
-    so_what_es: El siglo más rápido de la historia por un australiano
-  chart_check:
-    result: ok
-    template: ladder
+    url: https://live.staticflickr.com/7238/7223045392_5c9eb9f9d7_b.jpg
+    credit: dullhunk · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/14829735@N00/7223045392
+    query: smartphone social media
+- title: Las autoridades sanitarias australianas advierten contra el salvaje oeste de las infusiones intravenosas de bienestar tras varias hospitalizaciones.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+  good: false
+  trending: false
+  why: ''
+  cat: HEALTH
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/3694/9250811463_5eeb72f820_b.jpg
+    credit: Instant Vantage · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/44312356@N04/9250811463
+    query: hospital medical drip
 hashtags:
-- '#BondiBeach'
-- '#Woolworths'
-- '#JakeFraserMcGurk'
-- '#BigBashLeague'
-question: De qué manera deberían los propietarios proteger sus beneficios de reventa durante una caída inmobiliaria?
+- '#IncendioSwanReach'
+- '#InvestigacionBondiBeach'
+- '#DifamacionFacebook'
+- '#InfusionesBienestar'
+question: Como se esta preparando vuestra zona para el calor extremo y los posibles cortes de luz?

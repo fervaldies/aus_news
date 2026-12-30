@@ -1,13 +1,13 @@
-date: 2026-12-23
+date: 2026-12-30
 day: Wednesday
 news:
-- title: Australia's housing slump keeps eating away at resale profits
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716
+- title: Australia braces for power cuts as extreme heat and high winds hit.
+  source: OilPrice
+  url: https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html
   good: false
   trending: false
-  why: Homeowners are making far less money when selling their properties.
-  cat: ECONOMY
+  why: Extreme heat and high winds can cause unexpected household power outages.
+  cat: ENERGY
   visual:
     type: map
     country: Australia
@@ -16,75 +16,36 @@ news:
     lon: 133.7751
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Modern_residential_house_with_gardens_in_Mo_i_Rana.jpg
-    credit: Teigen fotoatelier · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=158523297
-    query: modern residential houses
-  chart:
-    type: chart
-    chart: bars
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: Cotality
-    hedge: false
-    title_en: Proportion of properties selling at a loss
-    labels_en:
-    - March
-    - June
-    - September
-    values:
-    - 3.8
-    - 4.6
-    - 5.4
+    url: https://live.staticflickr.com/215/488399852_77e197091f_b.jpg
+    credit: St_A_Sh · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/51655688@N00/488399852
+    query: electrical power lines
   chart_check:
-    result: ok
-    template: bars
-- title: Criminal gangs, not foreign governments, are driving Australia's cyberattack wave
-  source: NPR
-  url: https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks
+    result: 'not used: 46.5 isn''t in the article; 45.8 isn''t in the article; 44.7 isn''t in the article'
+- title: The Swan Reach fire scorches 1,000 hectares as temperatures soar to 46.5°C in South Australia.
+  source: The Star
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/swan-reach-fire-burns-1000ha-as-parts-of-south-australia-hit-465-deg-c
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: CLIMATE
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
+    place: South Australia
+    lat: -34.9285
+    lon: 138.6007
+    span: 12
   photo:
-    url: https://live.staticflickr.com/4107/5168943814_9bc3778a2e_b.jpg
-    credit: Jordanhill School D&T Dept · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/42042252@N02/5168943814
-    query: digital server rack
-- title: A cyberattack costs Australian Woolworths an estimated R12 billion in lost sales
-  source: News24
-  url: https://www.news24.com/business/tech/estimated-r12bn-of-sales-lost-by-australian-woolworths-due-to-hack-20261222/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/6169/6186540531_463ab3dfc8_b.jpg
-    credit: Yuya Tamai · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/76758469@N00/6186540531
-    query: supermarket grocery aisles
-  chart_check:
-    result: 'not used: 0.55 isn''t in the article'
-- title: The inquiry into the Bondi Beach mass shooting delivers its final report
+    url: https://live.staticflickr.com/4065/4374679067_237700d442_b.jpg
+    credit: _Nathan_W_ · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/7184658@N06/4374679067
+    query: bushfire smoke flames
+- title: The final report for the Bondi Beach mass shooting inquiry is officially submitted.
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
-  trending: false
+  trending: true
   why: ''
   cat: JUSTICE
   visual:
@@ -95,56 +56,46 @@ news:
     lon: 151.2767
     span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richie Diesterheft · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg
-    query: courthouse building exterior
-- title: Melbourne Renegades opener Jake Fraser-McGurk smashes the fastest century ever by an Australian in the Big Bash League
-  source: PerthNow
-  url: https://www.perthnow.com.au/sport/cricket/big-bash-league/big-bash-league-melbourne-renegades-opener-jake-fraser-mcgurk-hits-fastest-ever-century-c-23332665
+    url: https://live.staticflickr.com/65535/50134216852_723f54c615_b.jpg
+    credit: France1978 · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/51764518@N02/50134216852
+    query: court house building
+- title: An Australian mother faces a $395,400 court battle after false witchcraft and murder accusations spread on Facebook.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/world/australia/australian-mother-accused-of-murder-complicity-and-witchcraft-during-facebook-livestream-claims-spread-across-her-community-affected-her-family-and-mental-health-leading-to-a-395400-court-battle/articleshow/136751768.cms
   good: false
   trending: false
   why: ''
-  cat: SPORT
+  cat: TECH
   visual:
     type: icon
   photo:
-    url: https://live.staticflickr.com/5263/5756503034_173786d0d8_b.jpg
-    credit: Gareth1953 All Right Now · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/40837632@N05/5756503034
-    query: cricket bat stadium
-  chart:
-    type: chart
-    chart: ladder
-    unit: balls
-    prefix: ''
-    decimals: 0
-    source: Big Bash League
-    hedge: false
-    title_en: Fastest BBL centuries by balls faced
-    so_what_en: Fastest century ever by an Australian
-    labels_en:
-    - Jake Fraser-McGurk
-    - Craig Simmons
-    - Mitchell Owen
-    - Glenn Maxwell
-    - Josh Brown
-    - Steven Smith
-    values:
-    - 32
-    - 39
-    - 39
-    - 41
-    - 41
-    - 41
-    highlight: 0
-    ascending: true
-  chart_check:
-    result: ok
-    template: ladder
+    url: https://live.staticflickr.com/7238/7223045392_5c9eb9f9d7_b.jpg
+    credit: dullhunk · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/14829735@N00/7223045392
+    query: smartphone social media
+- title: Australian health authorities warn against the wild west of IV wellness infusions after hospitalizations.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+  good: false
+  trending: false
+  why: ''
+  cat: HEALTH
+  visual:
+    type: map
+    country: Australia
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/3694/9250811463_5eeb72f820_b.jpg
+    credit: Instant Vantage · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/44312356@N04/9250811463
+    query: hospital medical drip
 hashtags:
-- '#BondiBeach'
-- '#Woolworths'
-- '#JakeFraserMcGurk'
-- '#BigBashLeague'
-question: How should homeowners protect their resale profits during a housing market slump?
+- '#SwanReachFire'
+- '#BondiBeachInquiry'
+- '#FacebookDefamation'
+- '#IVWellnessInfusions'
+question: How is your area preparing for the extreme heat and potential power cuts?
