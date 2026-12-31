@@ -1,85 +1,83 @@
-date: 2026-12-24
+date: 2026-12-31
 day: Thursday
 news:
-- title: Hackers steal Fidelity customer data while Australia shuts down online portals
-  source: TNW
-  url: https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths
+- title: Australia's arts sector warns AI copyright plans threaten creators after a secret government briefing
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1280px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: W.carter · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg
+    query: computer keyboard
+- title: What is 'Happy Water', the deadly new drug cocktail seized in Australia?
+  source: Firstpost
+  url: https://www.firstpost.com/explainers/what-is-happy-water-the-deadly-drug-cocktail-seized-in-australia-for-the-first-time-14070012.html
+  good: false
+  trending: false
+  why: ''
+  cat: HEALTH
+  visual:
     type: map
     country: Australia
     place: Australia
-    lat: -25.274398
-    lon: 133.775136
+    lat: -25.2744
+    lon: 133.7751
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
-    query: computer server racks
-  chart_check:
-    result: 'not used: then vs now needs two dates and 1–3 things'
-- title: Australian tennis player Akira Santillan handed a seven-year doping ban
-  source: Times Now
-  url: https://www.timesnownews.com/sports/tennis/who-is-akira-santillan-the-australian-tennis-hope-handed-seven-year-doping-ban-article-156717138
+    url: https://upload.wikimedia.org/wikipedia/commons/d/da/National_Chemical_Laboratory-_Main_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Pogaface · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:National_Chemical_Laboratory-_Main_Entrance.jpg
+    query: chemical laboratory
+- title: Electrolux warns a cyberattack on Australian online stores may impact 18,000 customers
+  source: CNBC TV18
+  url: https://www.cnbctv18.com/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-20061103.htm
   good: false
   trending: false
   why: ''
-  cat: SPORT
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/46/184712100_675f5df33d_b.jpg
-    credit: rickydiver78 · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/67345655@N00/184712100
-    query: tennis racquet on court
-- title: This man tested Australia's longest mat-racing waterslide opening soon in Victoria
-  source: 7NEWS Australia
-  url: https://7news.com.au/lifestyle/this-man-tested-australias-longest-mat-racing-waterslide-set-to-open-boxing-day-in-victoria-c-23330288
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
+  cat: BUSINESS
   visual:
     type: map
     country: Australia
-    place: Victoria
-    lat: -37.4713
-    lon: 144.7852
-    span: 12
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Abandoned_water_slide_in_Arkansas_%282014%29.jpg/1280px-Abandoned_water_slide_in_Arkansas_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: kenzie campbell from springfield, mo · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Abandoned_water_slide_in_Arkansas_(2014).jpg
-    query: water slide park
-- title: Brookfield is selling Arc Infrastructure to Western Australia for $2 billion
-  source: The Globe and Mail
-  url: https://www.theglobeandmail.com/business/article-brookfield-to-sell-arc-infrastructure-to-western-australia-for-us2/
+    url: https://live.staticflickr.com/3186/2759159448_17455a0fb2_b.jpg
+    credit: Leonardo Rizzi · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/29479498@N05/2759159448
+    query: server room
+- title: Brookfield agrees to sell Arc Infrastructure to the Western Australian government
+  source: The Manila Times
+  url: https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia/2496582
   good: false
   trending: false
-  why: Public acquisition of infrastructure assets impacts state budgets and transport services.
-  cat: ECONOMY
+  why: ''
+  cat: BUSINESS
   visual:
     type: map
     country: Australia
     place: Western Australia
-    lat: -27.6728
-    lon: 121.6283
-    span: 25
+    lat: -25.3287
+    lon: 122.298
+    span: 12
   photo:
-    url: https://live.staticflickr.com/4019/4458690367_4f5b01153d_b.jpg
-    credit: Generic Brand Productions · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/48564837@N05/4458690367
-    query: freight train tracks
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CN_8015%2C_5690_and_5517_Hinton_-_Jasper.jpg/1280px-CN_8015%2C_5690_and_5517_Hinton_-_Jasper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Kabelleger / David Gubler · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:CN_8015,_5690_and_5517_Hinton_-_Jasper.jpg
+    query: freight train
 - title: The inquiry into the Bondi Beach mass shooting submits its final report
   source: U.S. News & World Report
   url: https://www.usnews.com/news/world/articles/2026-12-17/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report
   good: false
   trending: false
-  why: Public safety inquiries shape laws that protect communities from violent attacks.
+  why: ''
   cat: JUSTICE
   visual:
     type: map
@@ -89,13 +87,13 @@ news:
     lon: 151.2767
     span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Aerial_view_of_the_coastline_at_Red_Beach%2C_Graciosa_Island%2C_Azores%2C_Portugal_%28PPL1-Corrected%29_julesvernex2.jpg/1280px-Aerial_view_of_the_coastline_at_Red_Beach%2C_Graciosa_Island%2C_Azores%2C_Portugal_%28PPL1-Corrected%29_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_at_Red_Beach,_Graciosa_Island,_Azores,_Portugal_(PPL1-Corrected)_julesvernex2.jpg
-    query: beach coastline aerial
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/CourthousePostOfficeTampa01.jpg/1280px-CourthousePostOfficeTampa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Ebyabe · CC BY 2.5 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:CourthousePostOfficeTampa01.jpg
+    query: courthouse building
 hashtags:
-- '#Fidelity'
-- '#AkiraSantillan'
-- '#ArcInfrastructure'
+- '#ArtsSector'
+- '#HappyWater'
+- '#Electrolux'
 - '#BondiBeach'
-question: How concerned are you about the recent data breaches affecting financial services in Australia?
+question: Should artificial intelligence copyright protections be strengthened to safeguard Australian creators?
