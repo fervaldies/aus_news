@@ -2,87 +2,91 @@ date: 2026-12-25
 day: Friday
 news:
 - title: Matt Renshaw está fora do Test de Boxing Day e Sam Konstas entra no elenco da Austrália.
-  source: Hindustan Times
-  url: https://www.hindustantimes.com/cricket/australias-injury-crisis-deepens-as-matt-renshaw-ruled-out-of-boxing-day-test-sam-konstas-drafted-into-squad-101798113633939.html
+  source: Proto Thema
+  url: https://en.protothema.gr/2026/12/31/world-welcomes-2027-as-kiribati-new-zealand-tonga-fiji-and-ausatralia-ring-in-the-new-year/
+  good: false
+  trending: true
+  why: ''
+  cat: WORLD
+  visual:
+    type: map
+    country: Kiribati
+    place: Kiribati
+    lat: 1.8705
+    lon: -157.365
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Havelock_Island%2C_Mangrove_tree_on_the_beach%2C_Andaman_Islands.jpg/1280px-Havelock_Island%2C_Mangrove_tree_on_the_beach%2C_Andaman_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg
+    query: tropical island beach
+- title: Grupo de conservação compra Wooleen Station por US$ 4 milhões para proteger suas 228 espécies de vida selvagem.
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal
+  good: false
+  trending: false
+  why: Os cidadãos enfrentam potencial intervenção militar durante grandes eventos públicos nacionais.
+  cat: POLITICS
+  visual:
+    type: map
+    country: Australia
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
+- title: Australiano acusado de treinar pilotos militares chineses é extraditado para os EUA.
+  source: Outlook India
+  url: https://www.outlookindia.com/sports/cricket/melbourne-renegades-sale-second-ipl-franchise-joins-sunrisers-hyderabad-hyderabad-kingsmen-bbl
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: map
+    country: Australia
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ekana_cricket_stadium_.jpg/1280px-Ekana_cricket_stadium_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Escpl · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Ekana_cricket_stadium_.jpg
+    query: cricket stadium
+  chart_check:
+    result: 'not used: a range chart needs 2–8 rows'
+- title: Força de Defesa da Austrália gasta US$ 1,3 milhão por mês com remédios para emagrecer.
+  source: The Guardian
+  url: https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement
   good: false
   trending: false
   why: ''
   cat: SPORT
   visual:
     type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/1280px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Marie-Lan Nguyen · CC BY 2.5 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg
-    query: cricket bat and ball
-- title: Grupo de conservação compra Wooleen Station por US$ 4 milhões para proteger suas 228 espécies de vida selvagem.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms
-  good: false
+- title: Austrália enfrenta apelos para interromper exportações de armas para os Emirados Árabes Unidos por receio de uso no Sudão.
+  source: PerthNow
+  url: https://www.perthnow.com.au/entertainment/movies/australian-box-office-passes-1bn-for-first-time-since-2019-after-blockbuster-year-c-23349202
+  good: true
   trending: false
-  why: Protege terras pastoris frágeis e espécies nativas das pressões da agricultura comercial.
-  cat: CLIMATE
+  why: A maior receita de bilheteria reflete o aumento dos gastos dos consumidores com entretenimento.
+  cat: GOOD NEWS
   visual:
     type: map
     country: Australia
-    place: Wooleen Station
-    lat: -27.17
-    lon: 116.14
-    span: 6
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lascar_Australian_outback_%284563128400%29.jpg/1280px-Lascar_Australian_outback_%284563128400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jorge Láscar from Australia · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Lascar_Australian_outback_(4563128400).jpg
-    query: arid Australian outback
-- title: Australiano acusado de treinar pilotos militares chineses é extraditado para os EUA.
-  source: SBS Australia
-  url: https://www.sbs.com.au/news/article/former-fighter-pilot-daniel-duggan-accused-of-training-chinese-pilots-extradited/g3naw1gwi
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: United States of America
-    place: Estados Unidos
-    lat: 38.89
-    lon: -77.03
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
     span: 25
   photo:
-    url: https://live.staticflickr.com/3205/3931963863_c55b1e2078_b.jpg
-    credit: Ken Lund · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/75683070@N00/3931963863
-    query: courthouse building exterior
-- title: Força de Defesa da Austrália gasta US$ 1,3 milhão por mês com remédios para emagrecer.
-  source: PerthNow
-  url: https://www.perthnow.com.au/news/australian-defence-force-spends-13m-a-month-on-weight-loss-drugs-c-23312777
-  good: false
-  trending: false
-  why: ''
-  cat: HEALTH
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/6186/6127242068_23c80ef94f_b.jpg
-    credit: Images_of_Money · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/59937401@N07/6127242068
-    query: pharmaceutical medication bottles
-- title: Austrália enfrenta apelos para interromper exportações de armas para os Emirados Árabes Unidos por receio de uso no Sudão.
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-15/australia-weapons-arms-exports-transfers-uae-sudan-civil-war/107473190
-  good: false
-  trending: false
-  why: As exportações locais de armas correm o risco de alimentar conflitos estrangeiros e baixas civis.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: United Arab Emirates
-    place: Emirados Árabes Unidos
-    lat: 23.42
-    lon: 53.84
-    span: 12
-  photo:
-    url: https://live.staticflickr.com/3509/3313870718_430daf9731_b.jpg
-    credit: wirralwater · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/35626429@N08/3313870718
-    query: shipping port cargo containers
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Strood_510_seat_Queens_Cinema_auditorium_and_proscenium_arch_5708.jpg/1280px-Strood_510_seat_Queens_Cinema_auditorium_and_proscenium_arch_5708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: ClemRutter · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Strood_510_seat_Queens_Cinema_auditorium_and_proscenium_arch_5708.jpg
+    query: cinema auditorium seats
+  chart_check:
+    result: 'not used: a quoted sentence isn''t in the article'
