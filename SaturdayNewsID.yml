@@ -2,24 +2,19 @@ date: 2026-12-26
 day: Saturday
 news:
 - title: Dari larangan media sosial hingga serangan siber AI, Australia hadapi masa depan teknologi yang bergejolak
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil
+  source: Firstpost
+  url: https://www.firstpost.com/world/indian-diaspora/indian-national-drowns-at-melbourne-beach-family-seeks-mea-help-for-emergency-visas-to-attend-last-rites-ws-e-14070397.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: Keluarga di luar negeri menghadapi hambatan visa selama perjalanan darurat.
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/1704/26655728191_2043e1e6fc_b.jpg
-    credit: Open Grid Scheduler / Grid Engine · CC0 · Flickr
-    page: https://www.flickr.com/photos/29155878@N03/26655728191
-    query: computer servers
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 3
   chart:
     type: chart
     chart: slope
@@ -45,29 +40,8 @@ news:
     result: ok
     template: slope
 - title: Australia butuh lonjakan pembangunan rumah sebesar 58 persen untuk capai target 2029
-  source: Dispatch Times
-  url: https://dispatchtimes.com/australia-housing-target-albanese-2029/
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dalian_China_Construction-site-01.jpg/1280px-Dalian_China_Construction-site-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Dalian_China_Construction-site-01.jpg
-    query: residential construction site
-  chart_check:
-    result: 'not used: the headline says 58% but the chart doesn''t'
-- title: Sydney alami Natal terdingin dalam hampir 20 tahun saat badai hantam pantai timur
-  source: Times Now
-  url: https://www.timesnownews.com/world/australia/australia-weather-sydney-records-coldest-christmas-in-nearly-20-years-as-storms-batter-east-coast-article-156725366
+  source: 7NEWS Australia
+  url: https://7news.com.au/news/weather/australian-weather-forecast-holds-mixed-bag-heading-into-new-years-eve-c-23343620
   good: false
   trending: false
   why: ''
@@ -75,31 +49,19 @@ news:
   visual:
     type: map
     country: Australia
-    place: Sydney
-    lat: -33.8688
-    lon: 151.2093
-    span: 3
-  photo:
-    url: https://live.staticflickr.com/50/114538159_cb64552e0d_b.jpg
-    credit: jimmyharris · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/50216172@N00/114538159
-    query: Sydney Opera House
-- title: Perusahaan kekayaan Praemium peringatkan nama pelanggan dan detail akun mungkin bocor dalam pelanggaran data
-  source: Firstpost
-  url: https://www.firstpost.com/tech/praemium-data-breach-australian-wealth-firm-warns-customer-names-account-details-may-be-exposed-14068837.html
-  good: false
-  trending: false
-  why: Kebocoran data keuangan pribadi mengancam tabungan individu dan keamanan identitas.
-  cat: BUSINESS
-  visual:
-    type: icon
-- title: Biaya asuransi yang meroket buat warga Australia khawatir karena premi melonjak tajam selama satu dekade
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+  chart_check:
+    result: 'not used: the headline says 58% but the chart doesn''t'
+- title: Sydney alami Natal terdingin dalam hampir 20 tahun saat badai hantam pantai timur
   source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation
+  url: https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c
   good: false
   trending: false
-  why: Lonjakan premi asuransi secara langsung meningkatkan biaya hidup keluarga.
-  cat: ECONOMY
+  why: ''
+  cat: WEATHER
   visual:
     type: map
     country: Australia
@@ -107,6 +69,29 @@ news:
     lat: -25.2744
     lon: 133.7751
     span: 25
+- title: Perusahaan kekayaan Praemium peringatkan nama pelanggan dan detail akun mungkin bocor dalam pelanggaran data
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/science/wildlife/meet-claire-smith-the-australian-wildlife-advocate-who-founded-queenslands-first-24-hour-rescue-service-helped-establish-a-kangaroo-hospital-and-raised-600000-for-bushfire-affected-animals/articleshow/136778119.cms
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Australia
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
+    span: 12
+- title: Biaya asuransi yang meroket buat warga Australia khawatir karena premi melonjak tajam selama satu dekade
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: icon
   chart:
     type: chart
     chart: bars
@@ -130,5 +115,4 @@ news:
     - Biaya pembangunan rumah
     - Inflasi secara keseluruhan
   chart_check:
-    result: ok
-    template: bars
+    result: 'not used: 2010 isn''t in the article'

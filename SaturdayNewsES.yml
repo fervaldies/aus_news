@@ -1,73 +1,23 @@
-date: 2026-12-26
+date: 2027-01-02
 day: Saturday
 news:
-- title: Desde la prohibición de las redes sociales hasta los ciberataques de IA, Australia se enfrenta a un futuro tecnológico turbulento
-  source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil
+- title: Una familia solicita visados de emergencia tras el ahogamiento de un ciudadano indio en una playa de Melbourne
+  source: Firstpost
+  url: https://www.firstpost.com/world/indian-diaspora/indian-national-drowns-at-melbourne-beach-family-seeks-mea-help-for-emergency-visas-to-attend-last-rites-ws-e-14070397.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: Las familias en el extranjero se enfrentan a barreras de visado durante viajes de emergencia.
+  cat: SOCIETY
   visual:
     type: map
     country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/1704/26655728191_2043e1e6fc_b.jpg
-    credit: Open Grid Scheduler / Grid Engine · CC0 · Flickr
-    page: https://www.flickr.com/photos/29155878@N03/26655728191
-    query: computer servers
-  chart:
-    type: chart
-    chart: slope
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Australian Signals Directorate
-    hedge: false
-    title_en: Cyber incidents reported to ASD
-    so_what_en: Up more than 70%
-    periods:
-    - '2025'
-    - '2026'
-    series:
-    - label_en: Cyber incidents reported to ASD
-      from: 639
-      to: 1089
-      label_es: Incidentes cibernéticos notificados al ASD
-    highlight: 0
-    title_es: Incidentes cibernéticos notificados al ASD
-    so_what_es: Más de un 70 % más
-  chart_check:
-    result: ok
-    template: slope
-- title: Australia necesita un aumento del 58 por ciento en la construcción de viviendas para alcanzar su objetivo de 2029
-  source: Dispatch Times
-  url: https://dispatchtimes.com/australia-housing-target-albanese-2029/
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Australia
-    place: Australia
-    lat: -25.2744
-    lon: 133.7751
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dalian_China_Construction-site-01.jpg/1280px-Dalian_China_Construction-site-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Dalian_China_Construction-site-01.jpg
-    query: residential construction site
-  chart_check:
-    result: 'not used: the headline says 58% but the chart doesn''t'
-- title: Sídney tiembla con su Navidad más fría en casi 20 años mientras las tormentas azotan la costa este
-  source: Times Now
-  url: https://www.timesnownews.com/world/australia/australia-weather-sydney-records-coldest-christmas-in-nearly-20-years-as-storms-batter-east-coast-article-156725366
+    place: Melbourne
+    lat: -37.8136
+    lon: 144.9631
+    span: 3
+- title: Australia se enfrenta a una previsión meteorológica mixta de cara a Nochevieja
+  source: 7NEWS Australia
+  url: https://7news.com.au/news/weather/australian-weather-forecast-holds-mixed-bag-heading-into-new-years-eve-c-23343620
   good: false
   trending: false
   why: ''
@@ -75,31 +25,17 @@ news:
   visual:
     type: map
     country: Australia
-    place: Sídney
-    lat: -33.8688
-    lon: 151.2093
-    span: 3
-  photo:
-    url: https://live.staticflickr.com/50/114538159_cb64552e0d_b.jpg
-    credit: jimmyharris · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/50216172@N00/114538159
-    query: Sydney Opera House
-- title: La gestora de patrimonios Praemium advierte que los nombres de los clientes y los detalles de las cuentas podrían haber sido expuestos en una brecha de datos
-  source: Firstpost
-  url: https://www.firstpost.com/tech/praemium-data-breach-australian-wealth-firm-warns-customer-names-account-details-may-be-exposed-14068837.html
-  good: false
-  trending: false
-  why: Las filtraciones de datos financieros personales amenazan los ahorros individuales y la seguridad de la identidad.
-  cat: BUSINESS
-  visual:
-    type: icon
-- title: El encarecimiento desorbitado de los seguros preocupa a los australianos ante la subida masiva de las primas durante la última década
+    place: Australia
+    lat: -25.2744
+    lon: 133.7751
+    span: 25
+- title: Avisos por ola de calor en cinco estados mientras las temperaturas previas a Navidad superan los 40 ºC
   source: The Guardian
-  url: https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation
+  url: https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c
   good: false
   trending: false
-  why: El aumento de las primas de seguros encarece directamente el costo de vida de las familias.
-  cat: ECONOMY
+  why: ''
+  cat: WEATHER
   visual:
     type: map
     country: Australia
@@ -107,34 +43,34 @@ news:
     lat: -25.2744
     lon: 133.7751
     span: 25
-  chart:
-    type: chart
-    chart: bars
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: Guardian Australia
-    hedge: false
-    title_en: Cost increases over period
-    labels_en:
-    - Insurance premiums
-    - Homebuilding costs
-    - Overall inflation
-    values:
-    - 46
-    - 36
-    - 23
-    title_es: Aumentos de costes durante el periodo
-    labels_es:
-    - Primas de seguros
-    - Costes de construcción de viviendas
-    - Inflación general
+- title: Conoce al defensor de la fauna que fundó el primer servicio de rescate de 24 horas y hospital de canguros de Queensland
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/science/wildlife/meet-claire-smith-the-australian-wildlife-advocate-who-founded-queenslands-first-24-hour-rescue-service-helped-establish-a-kangaroo-hospital-and-raised-600000-for-bushfire-affected-animals/articleshow/136778119.cms
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Australia
+    place: Queensland
+    lat: -20.9176
+    lon: 142.7028
+    span: 12
+- title: Los costes disparados de los seguros preocupan a los australianos por el aumento de las primas
+  source: The Guardian
+  url: https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: icon
   chart_check:
-    result: ok
-    template: bars
+    result: 'not used: 2010 isn''t in the article'
 hashtags:
-- '#NavidadEnSídney'
-- '#Praemium'
-- '#ProhibiciónRedesSociales'
-- '#ObjetivoVivienda'
-question: Crees que la prohibicion de las redes sociales es el paso adecuado para el futuro tecnologico de Australia
+- '#PlayaDeMelbourne'
+- '#Nochevieja'
+- '#FaunaDeQueensland'
+- '#SegurosEnAustralia'
+question: Deberia el gobierno ayudar a las familias a conseguir visados de emergencia en circunstancias tragicas?
